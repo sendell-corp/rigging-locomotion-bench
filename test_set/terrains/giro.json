@@ -1,0 +1,1 @@
+{"nombre": "giro", "suelo": "plano", "recorrido": "giro", "meta_blender": [-5.0, -5.0, 0.0], "meta_gltf": [-5.0, 0.0, 5.0], "tiempo_max_s": 20, "radio_meta_m": 0.5, "pasillo_m": 1.0, "semilla": null, "colision_yarriba": {"cajas": [{"c": [0, -0.5, -5.5], "medias": [20, 0.5, 20], "q": [0, 0, 0, 1]}], "malla": null}}

@@ -1,0 +1,14 @@
+{
+ "frente": {
+  "u0": -1.0526557981967928,
+  "z1": 1.9526557445526125,
+  "m_por_px": 0.0021053116559982305,
+  "eje_u": "x (Blender; +x = izquierda del personaje, a la DERECHA de la imagen)"
+ },
+ "lado": {
+  "u0": -0.9899999007582665,
+  "z1": 1.8899998247623444,
+  "m_por_px": 0.0019799998164176944,
+  "eje_u": "y (Blender; el personaje mira a -y, a la IZQUIERDA de la imagen)"
+ }
+}

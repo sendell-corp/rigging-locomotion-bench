@@ -1,0 +1,26 @@
+{
+ "pub-humano": {
+  "suavidad_max_energia": 0.04916336907109112,
+  "sangrado_base_ref_pct": 0.002462867378986421,
+  "intersecciones_max": 10,
+  "aristas_p95_max_pct": 25,
+  "regla": "suavidad = 2x ref; sangrado = ref + 2 pp; intersecciones = 2x mediana ref (mínimo 10); aristas p95 = max(25 %, 1,1x ref)",
+  "ref_aristas_p95_mediana": 9.578208380736633
+ },
+ "pub-4brazos": {
+  "suavidad_max_energia": 0.04506595398196127,
+  "sangrado_base_ref_pct": 0.06703983089742205,
+  "intersecciones_max": 10,
+  "aristas_p95_max_pct": 25,
+  "regla": "suavidad = 2x ref; sangrado = ref + 2 pp; intersecciones = 2x mediana ref (mínimo 10); aristas p95 = max(25 %, 1,1x ref)",
+  "ref_aristas_p95_mediana": 9.378620603132704
+ },
+ "pub-caballo": {
+  "suavidad_max_energia": 0.03267023438451444,
+  "sangrado_base_ref_pct": 3.0387489333042703,
+  "intersecciones_max": 10,
+  "aristas_p95_max_pct": 30.28018735754853,
+  "regla": "suavidad = 2x ref; sangrado = ref + 2 pp; intersecciones = 2x mediana ref (mínimo 10); aristas p95 = max(25 %, 1,1x ref)",
+  "ref_aristas_p95_mediana": 27.527443052316844
+ }
+}

@@ -1,0 +1,16 @@
+malla,publica,concursante,nombre,compite,valido,huesos,topologia,topologia_ok,dentro_peor_pct,simetria_max_pct,cobertura_pct,sangrado_pct,suavidad,aristas_p95_mediana_pct,volumen_mediana_pct,intersecciones_mediana,cd_j2j_cm,banderas,banderas_lista,error,puesto
+pub-humano,True,gpt_r,"Agente GPT (gpt-6.1-terra, Codex CLI) escribe bpy",True,True,47,2-2-1,True,100.0,0.0,100.0,0.005,0.0883,35.2321,1.6286,0.0,2.125,2,"suavidad,deformacion",,3
+pub-humano,True,unirig,UniRig (checkpoint Articulation-XL2.0),True,True,52,2-2-1,True,100.0,0.4154,100.0,0.0,0.0572,16.5629,3.3507,0.0,2.183,1,suavidad,,2
+pub-humano,True,mesh2motion,"Mesh2Motion (plantilla, marcadores a mano)",True,True,28,2-2-1,True,100.0,0.0,100.0,0.0293,0.0431,0.0,1.2378,2.0,4.969,0,—,,1
+pub-humano,True,referencia,Rig del artista (referencia),False,True,65,2-2-1,True,100.0,0.0,100.0,0.0025,0.0246,9.5782,1.3449,0.0,0.0,0,—,,
+pub-humano,True,base_heat,Base clásica: esqueleto del artista + pesos de calor de Blender,False,True,65,2-2-1,True,100.0,0.0001,100.0,0.0003,0.0194,6.0656,1.1764,0.0,0.2773,0,—,,
+pub-4brazos,True,gpt_r,"Agente GPT (gpt-6.1-terra, Codex CLI) escribe bpy",True,True,87,2-4-1,True,100.0,0.0,100.0,0.0,0.0025,0.0,0.4179,0.0,2.6429,0,—,,1
+pub-4brazos,True,unirig,UniRig (checkpoint Articulation-XL2.0),True,True,52,2-2-1,False,100.0,0.5874,100.0,18.2582,0.0517,175.4293,2.8622,2.5,8.3993,4,"topologia,sangrado,suavidad,deformacion",,3
+pub-4brazos,True,mesh2motion,"Mesh2Motion (plantilla, marcadores a mano)",True,True,28,2-2-1,False,100.0,0.0,100.0,0.0165,0.0326,0.0,1.3071,16.0,9.7905,2,"topologia,deformacion",,2
+pub-4brazos,True,referencia,Rig del artista (referencia),False,True,111,2-4-1,True,100.0,0.0001,100.0,0.067,0.0225,9.3786,1.2838,0.0,0.0,0,—,,
+pub-4brazos,True,base_heat,Base clásica: esqueleto del artista + pesos de calor de Blender,False,True,111,2-4-1,True,100.0,0.0,100.0,0.0002,0.0182,5.5268,1.1725,0.0,0.25,0,—,,
+pub-caballo,True,gpt_r,"Agente GPT (gpt-6.1-terra, Codex CLI) escribe bpy",True,True,32,4-1-1,True,77.7778,0.0132,100.0,2.1647,0.034,20.1561,4.3981,0.0,11.3217,2,"dentro,suavidad",,1
+pub-caballo,True,unirig,UniRig (checkpoint Articulation-XL2.0),True,True,49,4-1-2,False,0.0,1.612,100.0,6.3002,0.0396,30.2581,5.3723,0.0,10.0417,4,"topologia,dentro,sangrado,suavidad",,2
+pub-caballo,True,mesh2motion,"Mesh2Motion (plantilla, marcadores a mano)",True,True,56,4-4-0,False,11.1111,0.0011,100.0,0.4235,0.0835,52.6472,7.239,2.0,10.9617,4,"topologia,dentro,suavidad,deformacion",,3
+pub-caballo,True,referencia,Rig del artista (referencia),False,True,28,4-2-1,False,50.7937,1.9878,100.0,3.0387,0.0163,27.5274,8.3583,0.0,0.0,2,"topologia,dentro",,
+pub-caballo,True,base_heat,Base clásica: esqueleto del artista + pesos de calor de Blender,False,True,28,4-2-1,False,50.7937,1.9878,100.0,6.1308,0.0088,32.6234,9.8221,0.0,0.703,4,"topologia,dentro,sangrado,deformacion",,

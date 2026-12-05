@@ -1,0 +1,535 @@
+{
+ "protocolo": "Marcadores colocados a mano por el operador (Claude) mirando las vistas ortográficas de m2m/marcas/*_r.png (rejilla de 50 px), sin ver el rig de referencia. Píxeles de 1000x1000; conversión a metros con m2m/marcas/<malla>.json. Humanos: nombres canónicos (se traducen a la plantilla «human»); caballo: nombres de la plantilla «horse». Los huesos sin marcador siguen a su antecesor marcado (como al mover un hueso en el editor de Mesh2Motion). Segunda pasada (antes de medir de nuevo): se añadió el nudillo del dedo medio de cada mano (dedos_L/R → middle_01 de la plantilla), porque sin él la punta de la mano de un hueso salía fuera de la malla; en la app es un clic más. Corrección de profundidad: los marcadores cuyo eje y (delante/detrás) quedaba fuera del miembro se llevaron al centro del miembro (marcados con corregido_segunda_pasada), como hace quien gira la cámara en el editor de Mesh2Motion.",
+ "fecha": "2026-12-04",
+ "marcas": {
+  "pub-humano": {
+   "pelvis": {
+    "frente": [
+     500,
+     460
+    ],
+    "lado_u": 505
+   },
+   "spine": {
+    "frente": [
+     500,
+     400
+    ],
+    "lado_u": 505
+   },
+   "chest": {
+    "frente": [
+     500,
+     290
+    ],
+    "lado_u": 517
+   },
+   "neck": {
+    "frente": [
+     500,
+     205
+    ],
+    "lado_u": 520
+   },
+   "head": {
+    "frente": [
+     500,
+     180
+    ],
+    "lado_u": 505
+   },
+   "thigh_L": {
+    "frente": [
+     535,
+     480
+    ],
+    "lado_u": 500
+   },
+   "shin_L": {
+    "frente": [
+     545,
+     690
+    ],
+    "lado_u": 520
+   },
+   "foot_L": {
+    "frente": [
+     540,
+     880
+    ],
+    "lado_u": 530
+   },
+   "upper_arm_L": {
+    "frente": [
+     580,
+     245
+    ],
+    "lado_u": 510
+   },
+   "forearm_L": {
+    "frente": [
+     705,
+     245
+    ],
+    "lado_u": 546,
+    "corregido_segunda_pasada": true
+   },
+   "hand_L": {
+    "frente": [
+     845,
+     255
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "thigh_R": {
+    "frente": [
+     465,
+     480
+    ],
+    "lado_u": 500
+   },
+   "shin_R": {
+    "frente": [
+     455,
+     690
+    ],
+    "lado_u": 520
+   },
+   "foot_R": {
+    "frente": [
+     460,
+     880
+    ],
+    "lado_u": 530
+   },
+   "upper_arm_R": {
+    "frente": [
+     420,
+     245
+    ],
+    "lado_u": 510
+   },
+   "forearm_R": {
+    "frente": [
+     295,
+     245
+    ],
+    "lado_u": 546,
+    "corregido_segunda_pasada": true
+   },
+   "hand_R": {
+    "frente": [
+     155,
+     255
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "dedos_L": {
+    "frente": [
+     880,
+     257
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "dedos_R": {
+    "frente": [
+     120,
+     257
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   }
+  },
+  "pub-4brazos": {
+   "pelvis": {
+    "frente": [
+     500,
+     460
+    ],
+    "lado_u": 505
+   },
+   "spine": {
+    "frente": [
+     500,
+     400
+    ],
+    "lado_u": 505
+   },
+   "chest": {
+    "frente": [
+     500,
+     290
+    ],
+    "lado_u": 517
+   },
+   "neck": {
+    "frente": [
+     500,
+     205
+    ],
+    "lado_u": 520
+   },
+   "head": {
+    "frente": [
+     500,
+     180
+    ],
+    "lado_u": 505
+   },
+   "thigh_L": {
+    "frente": [
+     535,
+     480
+    ],
+    "lado_u": 500
+   },
+   "shin_L": {
+    "frente": [
+     545,
+     690
+    ],
+    "lado_u": 520
+   },
+   "foot_L": {
+    "frente": [
+     540,
+     880
+    ],
+    "lado_u": 530
+   },
+   "upper_arm_L": {
+    "frente": [
+     580,
+     245
+    ],
+    "lado_u": 510
+   },
+   "forearm_L": {
+    "frente": [
+     705,
+     245
+    ],
+    "lado_u": 546,
+    "corregido_segunda_pasada": true
+   },
+   "hand_L": {
+    "frente": [
+     845,
+     255
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "thigh_R": {
+    "frente": [
+     465,
+     480
+    ],
+    "lado_u": 500
+   },
+   "shin_R": {
+    "frente": [
+     455,
+     690
+    ],
+    "lado_u": 520
+   },
+   "foot_R": {
+    "frente": [
+     460,
+     880
+    ],
+    "lado_u": 530
+   },
+   "upper_arm_R": {
+    "frente": [
+     420,
+     245
+    ],
+    "lado_u": 510
+   },
+   "forearm_R": {
+    "frente": [
+     295,
+     245
+    ],
+    "lado_u": 546,
+    "corregido_segunda_pasada": true
+   },
+   "hand_R": {
+    "frente": [
+     155,
+     255
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "dedos_L": {
+    "frente": [
+     880,
+     257
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   },
+   "dedos_R": {
+    "frente": [
+     120,
+     257
+    ],
+    "lado_u": 540,
+    "corregido_segunda_pasada": true
+   }
+  },
+  "pub-caballo": {
+   "hips": {
+    "lado": [
+     720,
+     420
+    ],
+    "frente_u": 500
+   },
+   "tail_1": {
+    "lado": [
+     840,
+     370
+    ],
+    "frente_u": 500
+   },
+   "tail_leaf": {
+    "lado": [
+     925,
+     590
+    ],
+    "frente_u": 500
+   },
+   "spine_2": {
+    "lado": [
+     550,
+     420
+    ],
+    "frente_u": 500
+   },
+   "spine_4": {
+    "lado": [
+     360,
+     390
+    ],
+    "frente_u": 500
+   },
+   "spine_6": {
+    "lado": [
+     260,
+     260
+    ],
+    "frente_u": 500
+   },
+   "head": {
+    "lado": [
+     190,
+     190
+    ],
+    "frente_u": 500
+   },
+   "nose": {
+    "lado": [
+     80,
+     300
+    ],
+    "frente_u": 500
+   },
+   "head_leaf": {
+    "lado": [
+     55,
+     315
+    ],
+    "frente_u": 500
+   },
+   "back_leg_upper_l": {
+    "lado": [
+     740,
+     470
+    ],
+    "frente_u": 600
+   },
+   "back_leg_upper_r": {
+    "lado": [
+     740,
+     470
+    ],
+    "frente_u": 400
+   },
+   "back_leg_lower_l": {
+    "lado": [
+     760,
+     560
+    ],
+    "frente_u": 612
+   },
+   "back_leg_lower_r": {
+    "lado": [
+     760,
+     560
+    ],
+    "frente_u": 388
+   },
+   "back_leg_ankle_l": {
+    "lado": [
+     855,
+     620
+    ],
+    "frente_u": 612
+   },
+   "back_leg_ankle_r": {
+    "lado": [
+     855,
+     620
+    ],
+    "frente_u": 388
+   },
+   "back_leg_foot_l": {
+    "lado": [
+     850,
+     800
+    ],
+    "frente_u": 612
+   },
+   "back_leg_foot_r": {
+    "lado": [
+     850,
+     800
+    ],
+    "frente_u": 388
+   },
+   "back_leg_toe_l": {
+    "lado": [
+     830,
+     830
+    ],
+    "frente_u": 612
+   },
+   "back_leg_toe_r": {
+    "lado": [
+     830,
+     830
+    ],
+    "frente_u": 388
+   },
+   "back_leg_leaf_l": {
+    "lado": [
+     825,
+     845
+    ],
+    "frente_u": 612
+   },
+   "back_leg_leaf_r": {
+    "lado": [
+     825,
+     845
+    ],
+    "frente_u": 388
+   },
+   "front_scapula_l": {
+    "lado": [
+     370,
+     380
+    ],
+    "frente_u": 560
+   },
+   "front_scapula_r": {
+    "lado": [
+     370,
+     380
+    ],
+    "frente_u": 440
+   },
+   "front_humerus_l": {
+    "lado": [
+     330,
+     500
+    ],
+    "frente_u": 600
+   },
+   "front_humerus_r": {
+    "lado": [
+     330,
+     500
+    ],
+    "frente_u": 400
+   },
+   "front_leg_upper_l": {
+    "lado": [
+     370,
+     570
+    ],
+    "frente_u": 612
+   },
+   "front_leg_upper_r": {
+    "lado": [
+     370,
+     570
+    ],
+    "frente_u": 388
+   },
+   "front_leg_lower_l": {
+    "lado": [
+     370,
+     680
+    ],
+    "frente_u": 612
+   },
+   "front_leg_lower_r": {
+    "lado": [
+     370,
+     680
+    ],
+    "frente_u": 388
+   },
+   "front_leg_ankle_l": {
+    "lado": [
+     360,
+     800
+    ],
+    "frente_u": 612
+   },
+   "front_leg_ankle_r": {
+    "lado": [
+     360,
+     800
+    ],
+    "frente_u": 388
+   },
+   "front_leg_foot_l": {
+    "lado": [
+     345,
+     830
+    ],
+    "frente_u": 612
+   },
+   "front_leg_foot_r": {
+    "lado": [
+     345,
+     830
+    ],
+    "frente_u": 388
+   },
+   "front_leg_leaf_l": {
+    "lado": [
+     345,
+     845
+    ],
+    "frente_u": 612
+   },
+   "front_leg_leaf_r": {
+    "lado": [
+     345,
+     845
+    ],
+    "frente_u": 388
+   }
+  }
+ }
+}

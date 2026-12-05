@@ -1,0 +1,89 @@
+{
+ "id": "pub-4brazos",
+ "publica": true,
+ "categoria": "monstruo de 4 brazos",
+ "fuente": "Derivado del maniquí de la Quaternius Universal Animation Library (CC0): cada brazo se duplica 30 cm más abajo",
+ "licencia": "CC0 1.0 (derivado de CC0)",
+ "url": "https://quaternius.com/packs/universalanimationlibrary.html",
+ "altura_m": 1.8,
+ "brazos_extra": {
+  "brazo": "upperarm_%s",
+  "padre": "spine_01",
+  "abajo_m": 0.3,
+  "adentro_m": 0.04
+ },
+ "extremidades": {
+  "piernas": 2,
+  "brazos": 4,
+  "cabeza": 1
+ },
+ "raiz": "pelvis",
+ "pies": {
+  "L": "foot_l",
+  "R": "foot_r"
+ },
+ "limites": [
+  [
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   1
+  ],
+  [
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   1
+  ],
+  [
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   -1
+  ],
+  [
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   -1
+  ]
+ ],
+ "masa_kg": 90,
+ "mapa": {
+  "pelvis": "pelvis",
+  "pecho": "spine_03",
+  "brazo_sup_L": "upperarm_l",
+  "antebrazo_L": "lowerarm_l",
+  "mano_L": "hand_l",
+  "brazo_sup_R": "upperarm_r",
+  "antebrazo_R": "lowerarm_r"
+ },
+ "huesos_ref": 111,
+ "altura_medida_m": 1.8,
+ "vertices": 15124,
+ "triangulos": 24439,
+ "arriba": "+Y (glTF)",
+ "delante": "+Z (glTF)",
+ "clip_artista": null,
+ "tiene_rig_ref": true,
+ "mapa_proc": {
+  "root": "root",
+  "pelvis": "pelvis",
+  "spine": "spine_01",
+  "chest": "spine_03",
+  "neck": "neck_01",
+  "head": "Head",
+  "thigh_L": "thigh_l",
+  "shin_L": "calf_l",
+  "foot_L": "foot_l",
+  "thigh_R": "thigh_r",
+  "shin_R": "calf_r",
+  "foot_R": "foot_r",
+  "upper_arm_L": "upperarm_l",
+  "forearm_L": "lowerarm_l",
+  "hand_L": "hand_l",
+  "upper_arm_R": "upperarm_r",
+  "forearm_R": "lowerarm_r",
+  "hand_R": "hand_r"
+ }
+}

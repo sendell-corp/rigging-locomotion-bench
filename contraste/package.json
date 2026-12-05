@@ -1,0 +1,8 @@
+{
+ "name": "contraste-min",
+ "private": true,
+ "type": "module",
+ "dependencies": {
+  "jolt-physics": "1.1.1"
+ }
+}

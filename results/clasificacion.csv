@@ -1,0 +1,19 @@
+pista,conjunto,concursante,nombre,compite,pruebas,banderas_total,banderas_media,rigs_validos,topologia_ok,deform_p95_media_pct,metas,desliz_media_cm,penetr_media_cm,residual_media,fisica_evaluada
+R,publico,gpt_r,"Agente GPT (gpt-6.1-terra, Codex CLI) escribe bpy",True,3,4,1.33,3,3,18.5,,,,,
+R,privado,gpt_r,"Agente GPT (gpt-6.1-terra, Codex CLI) escribe bpy",True,2,5,2.5,2,2,44.5,,,,,
+R,publico,unirig,UniRig (checkpoint Articulation-XL2.0),True,3,9,3.0,3,1,74.1,,,,,
+R,privado,unirig,UniRig (checkpoint Articulation-XL2.0),True,2,4,2.0,2,1,40.2,,,,,
+R,publico,mesh2motion,"Mesh2Motion (plantilla, marcadores a mano)",True,3,6,2.0,3,1,17.5,,,,,
+R,privado,mesh2motion,"Mesh2Motion (plantilla, marcadores a mano)",True,2,5,2.5,2,1,149.0,,,,,
+R,publico,referencia,Rig del artista (referencia),False,3,2,0.67,3,2,15.5,,,,,
+R,privado,referencia,Rig del artista (referencia),False,1,0,0.0,1,1,22.5,,,,,
+R,publico,base_heat,Base clásica: esqueleto del artista + pesos de calor de Blender,False,3,4,1.33,3,2,14.7,,,,,
+R,privado,base_heat,Base clásica: esqueleto del artista + pesos de calor de Blender,False,1,1,1.0,1,1,46.7,,,,,
+L,publico,gpt,Agente GPT (gpt-6.1-terra) camina por código,True,15,24,1.6,,,,15,0.29,7.98,0.846,12
+L,privado,gpt,Agente GPT (gpt-6.1-terra) camina por código,True,5,10,2.0,,,,5,0.0,0.03,1.041,5
+L,publico,m2m,Mesh2Motion «walk» (retarget + adaptador estándar),True,15,45,3.0,,,,15,11.97,15.65,0.739,10
+L,privado,m2m,Mesh2Motion «walk» (retarget + adaptador estándar),True,5,14,2.8,,,,5,6.69,11.08,0.774,4
+L,publico,artista,Clip del artista (en el sitio + adaptador estándar),False,10,28,2.8,,,,10,17.72,18.14,0.678,7
+L,privado,artista,Clip del artista (en el sitio + adaptador estándar),False,5,18,3.6,,,,5,21.03,7.17,0.895,4
+L,publico,proc,"Referencia procedural, método Forja",False,10,24,2.4,,,,10,2.06,9.28,1.029,8
+L,privado,proc,"Referencia procedural, método Forja",False,5,10,2.0,,,,5,1.99,13.08,1.001,3

@@ -1,0 +1,53 @@
+{
+ "id": "pub-caballo",
+ "publica": true,
+ "categoria": "cuadrúpedo",
+ "fuente": "Quaternius Farm Animals Pack, Horse.blend",
+ "licencia": "CC0 1.0",
+ "url": "https://opengameart.org/content/lowpoly-animated-farm-animal-pack",
+ "altura_m": 1.6,
+ "accion": "Walk",
+ "subdividir": 2,
+ "reparentar": {
+  "FrontFoot.R": "FrontLowLeg.R",
+  "FrontFoot.L": "FrontLowLeg.L",
+  "BackFoot.R": "BackLowLeg.R",
+  "BackFoot.L": "BackLowLeg.L"
+ },
+ "extremidades": {
+  "piernas": 4,
+  "brazos": 1,
+  "cabeza": 1
+ },
+ "nota_extremidades": "«brazos» cuenta las extremidades intermedias: en el caballo, la cola",
+ "raiz": "Body",
+ "pies": {
+  "DI": "FrontFoot.L",
+  "DD": "FrontFoot.R",
+  "TI": "BackFoot.L",
+  "TD": "BackFoot.R"
+ },
+ "limites": [],
+ "masa_kg": 400,
+ "accion_rango": [
+  1,
+  33
+ ],
+ "nota_accion": "la acción Walk declara 1–65, pero el ciclo se mueve solo en 1–33 (24 cps); el resto es la última pose quieta",
+ "pies_incluye_padre": true,
+ "nota_pies": "en el ragdoll, la caña (hueso padre de la pezuña) también cuenta como pie: la pezuña es diminuta",
+ "malla_soldar": true,
+ "huesos_ref": 28,
+ "altura_medida_m": 1.5916,
+ "vertices": 5762,
+ "triangulos": 11520,
+ "arriba": "+Y (glTF)",
+ "delante": "+Z (glTF)",
+ "clip_artista": {
+  "accion": "Walk",
+  "cuadros": 41,
+  "duracion_s": 1.3333333333333333,
+  "fps_origen": 24.0
+ },
+ "tiene_rig_ref": true
+}

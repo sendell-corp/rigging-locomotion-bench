@@ -1,0 +1,17 @@
+malla,pista,defecto,metrica,limpio,con_defecto,detecta,otras,esperado
+pub-humano,R,pesos_brazos,sangrado,0.0025,19.2293,True,cobertura,
+pub-humano,R,hueso_fuera,dentro,100.0,0.0,True,simetria,
+pub-humano,R,hueso_nulo,jerarquia,0,1,True,—,
+pub-humano,R,sin_brazo,topologia,2-2-1,2-1-1,True,simetria,
+pub-humano,R,pesos_sin_normalizar,cobertura,100.0,95.0626,True,deformacion,
+pub-humano,R,ruido_pesos,suavidad,0.0246,0.0536,True,—,
+pub-humano,R,raiz_doble,jerarquia,1,2,True,—,
+pub-humano,L,deslizar3,deslizamiento cm/paso,1.49,4.49,True,—,sube ~3
+pub-humano,L,penetrar2,penetración máx. cm,0.0,2.0,True,—,sube ~2
+pub-humano,L,flotar5,sin apoyo %,0.0,100.0,True,—,100 %
+pub-humano,L,flotar5,Jolt: residual vertical ×peso,0.549,0.645,True,—,sube
+pub-humano,L,penetrar2,Jolt: residual vertical ×peso,0.549,0.613,False,—,baja (el suelo empuja)
+pub-humano,L,arrastre3,Jolt: residual ×peso,1.072,1.089,True,—,sube
+pub-humano,L,inclinar15,Jolt: par de la mano,0.173,0.315,True,—,sube
+pub-humano,L,ladear12,Jolt: ZMP fuera del apoyo %,75,80.995,True,—,sube
+pub-humano,L,deslizar3,Jolt: residual ×peso,1.072,1.072,,—,no aplica (solo se mueve el pie)

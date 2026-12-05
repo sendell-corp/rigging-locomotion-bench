@@ -1,0 +1,25 @@
+{
+ "regla": "Umbrales físicos v2 por criatura = el valor del clip del artista de esa criatura en plano recto (fijado antes de correr concursantes): la bandera dice «necesita más mano invisible / peor equilibrio que el clip del propio artista».",
+ "valores": {
+  "pub-humano": {
+   "residual_max_peso": 0.6787639037478286,
+   "equilibrio_fuera_max_pct": 83.44370860927152,
+   "fuente": "clip del artista de pub-humano en plano recto"
+  },
+  "private humanoid": {
+   "residual_max_peso": 0.8322096014616072,
+   "equilibrio_fuera_max_pct": 70.2247191011236,
+   "fuente": "clip del artista de the private humanoid en plano recto"
+  },
+  "pub-caballo": {
+   "residual_max_peso": 0.6654170154215001,
+   "equilibrio_fuera_max_pct": 8.098591549295774,
+   "fuente": "clip del artista de pub-caballo en plano recto"
+  },
+  "pub-4brazos": {
+   "residual_max_peso": 0.6787639037478286,
+   "equilibrio_fuera_max_pct": 83.44370860927152,
+   "fuente": "clip del artista del humanoide público (malla de origen)"
+  }
+ }
+}
