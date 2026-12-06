@@ -1,0 +1,103 @@
+{
+ "accion": "run",
+ "cuadros_ciclo": 14,
+ "duracion_ciclo_s": 0.5833333333333334,
+ "velocidad_declarada_ms": 2.6,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 0.9473150505775172,
+  "por_pie_cm_por_paso": {
+   "FL": 0.95,
+   "FR": 0.97,
+   "HL": 0.92,
+   "HR": 0.95
+  },
+  "pasos_en_ciclo": {
+   "FL": 1,
+   "FR": 1,
+   "HL": 1,
+   "HR": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.002602382664917968,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 0.16352868291765585
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.9947340387261292,
+  "umbral_salto_cm": 1.1995,
+  "acel_p99_mediana_cm_cuadro2": 8.592846316522182,
+  "acel_p99_max_cm_cuadro2": 11.839649558060863
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 14,
+  "familia": "quadruped",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "marcha": {
+  "familia": "quadruped",
+  "pies": {
+   "FL": "FL",
+   "FR": "FR",
+   "HL": "HL",
+   "HR": "HR"
+  },
+  "factor_apoyo": {
+   "FL": 0.357,
+   "FR": 0.357,
+   "HL": 0.357,
+   "HR": 0.357
+  },
+  "apoyos_por_ciclo": {
+   "FL": 1,
+   "FR": 1,
+   "HL": 1,
+   "HR": 1
+  },
+  "fases_centro_apoyo": {
+   "FL": 0.143,
+   "FR": 0.643,
+   "HL": 0.643,
+   "HR": 0.143
+  },
+  "patron": "trot",
+  "error_patron": 0.0,
+  "errores_todos": {
+   "lateral_sequence_walk": 0.125,
+   "diagonal_sequence_walk": 0.125,
+   "trot": 0.0,
+   "pace": 0.25,
+   "canter": 0.083,
+   "transverse_gallop": 0.2,
+   "rotary_gallop": 0.25,
+   "bound": 0.25
+  },
+  "factor_apoyo_medio": 0.357
+ },
+ "froude": 0.5992110978150069,
+ "brazos_amplitud_y_cm": {
+  "AL": 55.0,
+  "AR": 55.0
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 15
+}

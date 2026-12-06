@@ -128,6 +128,98 @@ works), Node ≥ 22.6 for the physics (`.ts` runs directly), and the open test s
   that is the next run.
 - **No human blind evaluation yet.** Anonymous side-by-side clips are rendered for it.
 
+## Animation track (v2): 3 creatures × walk / run / attack × 4 models
+
+*Resumen en español:* nueva pista de animación. Cuatro modelos (GPT 6.1 Terra, Claude Sonnet 5.5, Opus 5.5 y Fable 5.2)
+animan tres criaturas (bicho de 6 patas, centauro y gorila) caminando, corriendo y atacando, con un esqueleto fijo por
+criatura. Las banderas automáticas apenas separan a los modelos (1 a 5 en 9 tareas); el juicio visual sí, y a veces
+contradice las cifras. Es un intento por tarea, con esqueletos prestados, y el juez visual es una IA de la misma casa que
+tres de los concursantes: **no alcanza para decir qué modelo anima mejor.** Faltan repeticiones, jueces humanos a ciegas y
+más criaturas. Si quieres calificar los clips, abre un issue con tus notas.
+
+Everything lives in [`animation/`](animation). The design and thresholds
+([`animation/DISENO-ANIM.md`](animation/DISENO-ANIM.md), `harness/umbrales.anim.json`) were fixed before any contestant ran
+and were checked with 15 seeded defects (15/15 caught) and a synthetic gait test (34/36 patterns classified correctly; the
+two misses are canter vs. lateral-sequence walk).
+
+**Setup.** Each model gets one creature rig, writes a Blender `bpy` script that creates the `walk`, `run` or `attack`
+action, and may look at its own result through a contact-sheet tool (12 tool runs and 30 min per task). The same fixed rig
+is used for all four models: creature 1 uses the Claude Opus 5.5 rig, creatures 3 and 5 use Claude Sonnet 5.5 rigs (the rigs
+with the fewest rigging flags in track R). **One attempt per task, 36 tasks.**
+
+**Meshes and licences.** All three creatures were rigged on the open **TRELLIS** meshes (Microsoft TRELLIS, MIT), the ones
+from the open v2 creature set. No mesh from a non-open generator is in this repository or in any clip. Rigs are in
+[`animation/rigs/`](animation/rigs) (`.glb`: TRELLIS mesh + the armature and skin weights written by the model named in the file).
+
+### Results
+
+Automatic flags (lower is better; a task with no valid action counts as 8) and visual judgment (good / mediocre / broken):
+
+| Contestant | Flags (9 tasks) | Clean tasks | Visual: good / mediocre / broken | Total time | Looks / PNGs opened |
+|---|---|---|---|---|---|
+| GPT `gpt-6.1-terra` (Codex, ultra) | **1** | 8 | 4 / 5 / 0 | 42 min | 24 / 0 |
+| Claude Fable 5.2 | **1** | 8 | 4 / 4 / 1 | 229 min | 26 / 30 |
+| Claude Opus 5.5 | **2** | 7 | 6 / 1 / 2 | 256 min | 31 / 45 |
+| Claude Sonnet 5.5 | **5** | 4 | 2 / 7 / 0 | 154 min | 53 / 35 |
+
+Full per-task table with every metric and the visual note: [`animation/results/TABLAS-ANIM.md`](animation/results/TABLAS-ANIM.md)
+(Spanish), machine-readable in `tablas-anim.json`, per-task metrics in `animation/results/per_task/`, judgments in
+[`visual_judgment.json`](animation/results/visual_judgment.json), and the scripts each model wrote in
+[`animation/agent_scripts/`](animation/agent_scripts).
+
+What stands out:
+
+- **The flags barely separate the models.** Between 1 and 5 flags in 9 tasks; almost everything passes.
+- **The visual judgment does separate them, and sometimes disagrees with the numbers.** Fable's fast centaur gallop has
+  0 flags and is judged *broken* (front legs bend into S shapes). Opus's gorilla run has 0 flags and is judged *broken*
+  (limbs cross through each other). Opus's gorilla attack also passes and leaves a thread of mesh down to the floor. In the
+  other direction, GPT's walks and runs are clean but cautious: slow, with short steps and small blows.
+- **GPT never opened an image** (24 calls to the look tool, 0 PNGs viewed) and worked from the printed numbers only.
+- **The gorilla is hard for everyone:** its TRELLIS mesh has double walls and looks rubbery in every contestant's clip.
+
+### Cost and time
+
+Notional list-price cost of the 9 tasks per contestant, not an invoice (the runs used flat-rate subscriptions):
+
+| Contestant | Tokens (in / out) | Cost, USD | Source |
+|---|---|---|---|
+| GPT `gpt-6.1-terra` | 11,031,855 in (10,726,656 cached) / 67,506 out | **≈ 1.18** | Codex logs × official price, read 2026-12-06 on <https://developers.openai.com/api/docs/pricing>: Standard tier, short context, 1.00 / 0.05 (cached) / 5.00 USD per million tokens (in / cached / out). 0.305 + 0.536 + 0.338 = 1.179. With long-context pricing it would be ≈ 2.19. |
+| Claude Sonnet 5.5 | see table | 17.45 | `total_cost_usd` reported by the Claude CLI per task, summed (list price × tokens, includes cache discounts) |
+| Claude Opus 5.5 | see table | 56.98 | same |
+| Claude Fable 5.2 | see table | 81.75 | same, **an estimate**: the CLI used (2.1.312) does not recognise the model name `claude-fable-5-2`, although the API served it |
+
+Per-task tokens, times and cost are in the "Uso por tarea" table of `TABLAS-ANIM.md`. Times include waiting for a lock
+because two contestants shared one Blender: Opus and Fable went over the announced 30 minutes on several tasks (the hard
+cut at 40 minutes was never reached).
+
+### What this does not show
+
+- **It is not enough to say which model animates best.**
+- **One attempt per task.** The same model could land elsewhere on a second run.
+- **Borrowed rigs.** Creature 1 uses an Opus rig and creatures 3 and 5 use Sonnet rigs. All four models animate the same
+  rig, but the choice is not neutral and may favour some solutions.
+- **The visual judge is an AI from the same vendor as three of the contestants** (Claude judges clips made by Claude Sonnet,
+  Opus and Fable, and by GPT). The judgment was made by looking at clips and contact sheets, unblinded.
+- **Flags detect defects, not quality.** A clip with no flags can still look wrong, and the thresholds (for example the
+  one-frame jerk limit) are one reasonable choice among several.
+- **Physics (Jolt) was not run** in this track: there is no artist clip to calibrate the "invisible hand" threshold against.
+- Tool differences remain: GPT runs at *ultra* effort and Claude at *xhigh*; GPT may run any command in its sandbox while
+  Claude has a closed list.
+
+### What would be needed
+
+Several attempts per task (median and best), blind human judges rating anonymised clips on a fixed scale, more creatures
+and meshes (including a gorilla without double walls), and a physics stage calibrated per creature.
+
+### Help rate the clips
+
+The nine 2×2 comparison clips (the four models side by side, labelled; compressed to 1280×720) are in
+[`animation/grids/`](animation/grids). **How would you rate each model's result?** Open an
+[issue](https://github.com/sendell-corp/rigging-locomotion-bench/issues) with your ratings (creature, action, model, good / mediocre / broken, and why). Human ratings are
+exactly what this track is missing.
+
+The 4:28 explainer video (Spanish) is linked from the repository release page once published; it is not stored here.
+
 ## Layout
 
 ```
@@ -138,6 +230,7 @@ agents/             prompts, tools and the GPT agent's delivered scripts (open s
 mesh2motion_markers/ hand-placed markers and the views they were placed on
 results/            CSV of every metric, seeded-defect validation, calibrations
 media/              small clips
+animation/          animation track v2: design, harness, results, rigs, agent scripts, 2x2 clips
 ```
 
 ## License

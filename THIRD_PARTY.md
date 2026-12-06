@@ -25,3 +25,10 @@ Only aggregate numbers from it are published.
 | Jolt Physics / JoltPhysics.js (`jolt-physics` npm) | 1.1.1 (WASM) | MIT |
 | Contraste (physics core used by the harness) | vendored in `contraste/` | MIT (same authors as this repository) |
 | gltf-transform + meshoptimizer | 4.1.1 / 0.22.0, only to decode the meshopt-compressed Mesh2Motion clips | MIT |
+
+## Animation track (v2)
+
+| Item | Source | License | How it is used |
+|---|---|---|---|
+| Creature meshes (bug, centaur, gorilla) in `animation/rigs/` | Generated with Microsoft TRELLIS (`JeffreyXiang/TRELLIS-image-large`, repo `microsoft/TRELLIS`) from the project's own concept images, then retopologised to 25,000 triangles | TRELLIS: MIT | Fixed rigs the contestants animate |
+| Rigs (`animation/rigs/*.glb`) and animation scripts (`animation/agent_scripts/`) | Written by the AI contestants named in the files | Published as benchmark artifacts under the repository MIT licence | Inputs and outputs of the track |

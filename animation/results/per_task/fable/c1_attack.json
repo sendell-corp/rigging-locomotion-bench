@@ -1,0 +1,78 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 46,
+ "duracion_ciclo_s": 1.9166666666666667,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 0.0004451280800846443,
+  "por_pie_cm_por_paso": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.0,
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0
+  },
+  "pasos_en_ciclo": {
+   "L1": 1,
+   "L2": 1,
+   "L3": 1,
+   "R1": 1,
+   "R2": 1,
+   "R3": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.0,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 0.0002493407350812049
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.2212987447966032,
+  "umbral_salto_cm": 0.6545,
+  "acel_p99_mediana_cm_cuadro2": 1.3873499154725661,
+  "acel_p99_max_cm_cuadro2": 13.963662421611936
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 46,
+  "familia": "hexapod",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "head",
+  "recorrido_golpe_m": 0.6999702516669724,
+  "recorrido_pct_altura": 53.473663228951295,
+  "cuadro_vel_pico": 21,
+  "cuadro_golpe": 26,
+  "cuadro_anticipacion": 18,
+  "anticipacion_m": 0.2693683374032636,
+  "anticipacion_pct_recorrido": 38.482826486092165,
+  "cuadros_anticipacion_a_pico": 3,
+  "vel_pico_ms": 4.4738222976646345,
+  "picos_velocidad": 1,
+  "cuadros_recuperacion": 20,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 47
+}

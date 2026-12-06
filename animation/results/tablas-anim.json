@@ -1,0 +1,4184 @@
+{
+ "totales": {
+  "gpt": {
+   "banderas": 1,
+   "limpias": 8,
+   "tareas": 9,
+   "look": 24,
+   "imagenes": 0,
+   "segundos": 2561,
+   "coste_usd": 0,
+   "tokens_ent": 11031855,
+   "tokens_sal": 67506,
+   "visual": {
+    "bueno": 4,
+    "mediocre": 5,
+    "roto": 0
+   }
+  },
+  "sonnet": {
+   "banderas": 5,
+   "limpias": 4,
+   "tareas": 9,
+   "look": 53,
+   "imagenes": 35,
+   "segundos": 9285,
+   "coste_usd": 17.45,
+   "tokens_ent": 31081063,
+   "tokens_sal": 933980,
+   "visual": {
+    "bueno": 2,
+    "mediocre": 7,
+    "roto": 0
+   }
+  },
+  "opus": {
+   "banderas": 2,
+   "limpias": 7,
+   "tareas": 9,
+   "look": 31,
+   "imagenes": 45,
+   "segundos": 15376,
+   "coste_usd": 56.98,
+   "tokens_ent": 64022283,
+   "tokens_sal": 1424564,
+   "visual": {
+    "bueno": 6,
+    "mediocre": 1,
+    "roto": 2
+   }
+  },
+  "fable": {
+   "banderas": 1,
+   "limpias": 8,
+   "tareas": 9,
+   "look": 26,
+   "imagenes": 30,
+   "segundos": 13761,
+   "coste_usd": 81.75,
+   "tokens_ent": 34710687,
+   "tokens_sal": 1209356,
+   "visual": {
+    "bueno": 4,
+    "mediocre": 4,
+    "roto": 1
+   }
+  }
+ },
+ "tareas": {
+  "gpt/c1_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 40,
+    "duracion_ciclo_s": 1.6666666666666667,
+    "velocidad_declarada_ms": 0.14,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.3224227603356548,
+     "por_pie_cm_por_paso": {
+      "L1": 0.26,
+      "L2": 0.0,
+      "L3": 0.26,
+      "R1": 0.62,
+      "R2": 0.26,
+      "R3": 0.52
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.20372722187289583
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.57839618161412,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 0.7066774682476266,
+     "acel_p99_max_cm_cuadro2": 2.8506939921113523
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 40,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.625,
+      "L2": 0.6,
+      "L3": 0.625,
+      "R1": 0.6,
+      "R2": 0.625,
+      "R3": 0.625
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.2,
+      "L2": 0.688,
+      "L3": 0.2,
+      "R1": 0.713,
+      "R2": 0.2,
+      "R3": 0.7
+     },
+     "patron": "tripod",
+     "error_patron": 0.004,
+     "errores_todos": {
+      "tripod": 0.004,
+      "ripple": 0.115,
+      "wave": 0.218,
+      "tetrapod": 0.139
+     },
+     "factor_apoyo_medio": 0.617
+    },
+    "froude": 0.0024974515800203875,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 41
+   },
+   "uso": {
+    "segundos": 229,
+    "turnos": null,
+    "herramientas": 14,
+    "look": 3,
+    "measure": 3,
+    "bpy": 2,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 970810,
+    "tokens_sal": 6301,
+    "codigo": 0
+   }
+  },
+  "gpt/c1_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 16,
+    "duracion_ciclo_s": 0.6666666666666666,
+    "velocidad_declarada_ms": 0.72,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.242399040066245,
+     "por_pie_cm_por_paso": {
+      "L1": 0.1,
+      "L2": 0.0,
+      "L3": 1.04,
+      "R1": 0.25,
+      "R2": 0.0,
+      "R3": 0.06
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.3957451132009737
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.31885696819008114,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 3.3541510232698553,
+     "acel_p99_max_cm_cuadro2": 7.79634477026455
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 93.75,
+     "cuadros_evaluados": 16,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.375,
+      "L2": 0.438,
+      "L3": 0.5,
+      "R1": 0.312,
+      "R2": 0.5,
+      "R3": 0.438
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.281,
+      "L2": 0.75,
+      "L3": 0.219,
+      "R1": 0.812,
+      "R2": 0.219,
+      "R3": 0.75
+     },
+     "patron": "tripod",
+     "error_patron": 0.028,
+     "errores_todos": {
+      "tripod": 0.028,
+      "ripple": 0.137,
+      "wave": 0.219,
+      "tetrapod": 0.155
+     },
+     "factor_apoyo_medio": 0.427
+    },
+    "froude": 0.06605504587155962,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 17
+   },
+   "uso": {
+    "segundos": 445,
+    "turnos": null,
+    "herramientas": 20,
+    "look": 3,
+    "measure": 6,
+    "bpy": 3,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 2595390,
+    "tokens_sal": 10188,
+    "codigo": 0
+   }
+  },
+  "gpt/c1_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 48,
+    "duracion_ciclo_s": 2.0,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.174707816420437,
+     "por_pie_cm_por_paso": {
+      "L1": 7.05,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.00026639523203660553
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.3117266286910879,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 1.0931398217156454,
+     "acel_p99_max_cm_cuadro2": 11.977044597211725
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 48,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "toe_front.L",
+     "recorrido_golpe_m": 0.7543530557023552,
+     "recorrido_pct_altura": 57.628193712937765,
+     "cuadro_vel_pico": 17,
+     "cuadro_golpe": 20,
+     "cuadro_anticipacion": 14,
+     "anticipacion_m": 0.1320983112490981,
+     "anticipacion_pct_recorrido": 17.51147029239583,
+     "cuadros_anticipacion_a_pico": 3,
+     "vel_pico_ms": 6.018355822247445,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 28,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 49
+   },
+   "uso": {
+    "segundos": 239,
+    "turnos": null,
+    "herramientas": 7,
+    "look": 2,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 833182,
+    "tokens_sal": 6868,
+    "codigo": 0
+   }
+  },
+  "gpt/c3_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 40,
+    "duracion_ciclo_s": 1.6666666666666667,
+    "velocidad_declarada_ms": 0.28,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.9803268319216383,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 1.31,
+      "HL": 1.31,
+      "HR": 1.31
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.0025635517369870797
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.27695437202459916,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 1.9874122549840205,
+     "acel_p99_max_cm_cuadro2": 6.807852041353558
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 40,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.75,
+      "FR": 0.775,
+      "HL": 0.775,
+      "HR": 0.775
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.613,
+      "FR": 0.125,
+      "HL": 0.375,
+      "HR": 0.875
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.005,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.005,
+      "diagonal_sequence_walk": 0.247,
+      "trot": 0.128,
+      "pace": 0.122,
+      "canter": 0.08,
+      "transverse_gallop": 0.197,
+      "rotary_gallop": 0.197,
+      "bound": 0.247
+     },
+     "factor_apoyo_medio": 0.769
+    },
+    "froude": 0.006949430483534992,
+    "brazos_amplitud_y_cm": {
+     "AL": 49.8,
+     "AR": 49.8
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 41
+   },
+   "uso": {
+    "segundos": 228,
+    "turnos": null,
+    "herramientas": 9,
+    "look": 3,
+    "measure": 2,
+    "bpy": 1,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 887559,
+    "tokens_sal": 6193,
+    "codigo": 0
+   }
+  },
+  "gpt/c3_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 20,
+    "duracion_ciclo_s": 0.8333333333333334,
+    "velocidad_declarada_ms": 1.5,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.004309582071909908,
+     "por_pie_cm_por_paso": {
+      "FL": 0.01,
+      "FR": 0.0,
+      "HL": 0.01,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.006044650581316091,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.004207633028272539
+    },
+    "cierre": {
+     "error_max_cm": 2.470393475675526e-05,
+     "error_pct_altura": 1.0297596813987187e-05
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.6136822687987111,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 5.71114659525749,
+     "acel_p99_max_cm_cuadro2": 11.838774590386086
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 85.0,
+     "cuadros_evaluados": 20,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.45,
+      "FR": 0.4,
+      "HL": 0.4,
+      "HR": 0.45
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.2,
+      "FR": 0.725,
+      "HL": 0.725,
+      "HR": 0.2
+     },
+     "patron": "trot",
+     "error_patron": 0.012,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.125,
+      "diagonal_sequence_walk": 0.125,
+      "trot": 0.012,
+      "pace": 0.25,
+      "canter": 0.087,
+      "transverse_gallop": 0.2,
+      "rotary_gallop": 0.25,
+      "bound": 0.25
+     },
+     "factor_apoyo_medio": 0.425
+    },
+    "froude": 0.1994415636218588,
+    "brazos_amplitud_y_cm": {
+     "AL": 63.3,
+     "AR": 63.3
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 21
+   },
+   "uso": {
+    "segundos": 351,
+    "turnos": null,
+    "herramientas": 19,
+    "look": 3,
+    "measure": 4,
+    "bpy": 5,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 1572207,
+    "tokens_sal": 8902,
+    "codigo": 0
+   }
+  },
+  "gpt/c3_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 56,
+    "duracion_ciclo_s": 2.3333333333333335,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 1.529521114207455e-05
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.0,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 0.8469336301782407,
+     "acel_p99_max_cm_cuadro2": 11.195270461028874
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 56,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "hand_end.R",
+     "recorrido_golpe_m": 1.2580781649982096,
+     "recorrido_pct_altura": 52.44177428087576,
+     "cuadro_vel_pico": 19,
+     "cuadro_golpe": 23,
+     "cuadro_anticipacion": 15,
+     "anticipacion_m": 0.6045116521267585,
+     "anticipacion_pct_recorrido": 48.05040489098854,
+     "cuadros_anticipacion_a_pico": 4,
+     "vel_pico_ms": 6.73736413056403,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 33,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 57
+   },
+   "uso": {
+    "segundos": 121,
+    "turnos": null,
+    "herramientas": 6,
+    "look": 1,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 405983,
+    "tokens_sal": 3303,
+    "codigo": 0
+   }
+  },
+  "gpt/c5_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 40,
+    "duracion_ciclo_s": 1.6666666666666667,
+    "velocidad_declarada_ms": 0.3,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.5810583425091598,
+     "por_pie_cm_por_paso": {
+      "LL": 2.14,
+      "LR": 1.96,
+      "HL": 1.12,
+      "HR": 1.1
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.06833700026618317
+    },
+    "cierre": {
+     "error_max_cm": 0.00011087104819857046,
+     "error_pct_altura": 5.0418848657831046e-05
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.015061045656073946,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 2.0145363590273018,
+     "acel_p99_max_cm_cuadro2": 5.201982683325458
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 72.5,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 67.5,
+     "cuadros_evaluados": 40,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.75,
+      "HR": 0.525,
+      "FL": 0.725,
+      "FR": 0.725
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.362,
+      "HR": 0.975,
+      "FL": 0.625,
+      "FR": 0.125
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.039,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.039,
+      "diagonal_sequence_walk": 0.228,
+      "trot": 0.147,
+      "pace": 0.103,
+      "canter": 0.071,
+      "transverse_gallop": 0.178,
+      "rotary_gallop": 0.172,
+      "bound": 0.222
+     },
+     "factor_apoyo_medio": 0.681
+    },
+    "froude": 0.008737439930100479,
+    "brazos_amplitud_y_cm": {
+     "AL": 37.5,
+     "AR": 37.5
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 41
+   },
+   "uso": {
+    "segundos": 282,
+    "turnos": null,
+    "herramientas": 12,
+    "look": 3,
+    "measure": 3,
+    "bpy": 2,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 1064663,
+    "tokens_sal": 7527,
+    "codigo": 0
+   }
+  },
+  "gpt/c5_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 16,
+    "duracion_ciclo_s": 0.6666666666666666,
+    "velocidad_declarada_ms": 1.5,
+    "banderas": [
+     "deslizamiento"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 2.629065170030354,
+     "por_pie_cm_por_paso": {
+      "LL": 2.5,
+      "LR": 2.55,
+      "HL": 2.92,
+      "HR": 2.54
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.07444270886480808,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.09494621044723317
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.3242863966450927,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 12.168279233485482,
+     "acel_p99_max_cm_cuadro2": 19.019507157894083
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 50.0,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 75.0,
+     "cuadros_evaluados": 16,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.438,
+      "HR": 0.375,
+      "FL": 0.5,
+      "FR": 0.438
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.75,
+      "HR": 0.281,
+      "FL": 0.219,
+      "FR": 0.75
+     },
+     "patron": "trot",
+     "error_patron": 0.016,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.109,
+      "diagonal_sequence_walk": 0.141,
+      "trot": 0.016,
+      "pace": 0.234,
+      "canter": 0.068,
+      "transverse_gallop": 0.184,
+      "rotary_gallop": 0.234,
+      "bound": 0.234
+     },
+     "factor_apoyo_medio": 0.438
+    },
+    "froude": 0.21843599825251198,
+    "brazos_amplitud_y_cm": {
+     "AL": 62.5,
+     "AR": 62.5
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 17
+   },
+   "uso": {
+    "segundos": 255,
+    "turnos": null,
+    "herramientas": 18,
+    "look": 2,
+    "measure": 8,
+    "bpy": 2,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 1188528,
+    "tokens_sal": 7858,
+    "codigo": 0
+   }
+  },
+  "gpt/c5_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 66,
+    "duracion_ciclo_s": 2.75,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.3859814796532369,
+     "por_pie_cm_por_paso": {
+      "LL": 0.0,
+      "LR": 0.0,
+      "HL": 0.77,
+      "HR": 0.77
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 1.5770765720245352
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.8950107785227704,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 3.156143485407428,
+     "acel_p99_max_cm_cuadro2": 19.359555778160583
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 13.636363636363635,
+     "modo": "biped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 13,
+     "familia": "biped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "fingers.R",
+     "recorrido_golpe_m": 2.4091545969947994,
+     "recorrido_pct_altura": 109.55682569326055,
+     "cuadro_vel_pico": 26,
+     "cuadro_golpe": 30,
+     "cuadro_anticipacion": 19,
+     "anticipacion_m": 0.6144964009123411,
+     "anticipacion_pct_recorrido": 25.50672346552062,
+     "cuadros_anticipacion_a_pico": 7,
+     "vel_pico_ms": 13.63267084716508,
+     "picos_velocidad": 2,
+     "cuadros_recuperacion": 36,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 67
+   },
+   "uso": {
+    "segundos": 411,
+    "turnos": null,
+    "herramientas": 14,
+    "look": 4,
+    "measure": 4,
+    "bpy": 2,
+    "imagenes_vistas": 0,
+    "coste_usd": null,
+    "tokens_ent": 1513533,
+    "tokens_sal": 10366,
+    "codigo": 0
+   }
+  },
+  "sonnet/c1_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 24,
+    "duracion_ciclo_s": 1.0,
+    "velocidad_declarada_ms": 0.5,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.003850196842960066,
+     "por_pie_cm_por_paso": {
+      "L1": 0.01,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.3666000314600145
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.6286996283640408,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 1.8823576692311959,
+     "acel_p99_max_cm_cuadro2": 4.40932798173874
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 24,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.583,
+      "L2": 0.542,
+      "L3": 0.583,
+      "R1": 0.542,
+      "R2": 0.583,
+      "R3": 0.542
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.271,
+      "L2": 0.792,
+      "L3": 0.271,
+      "R1": 0.792,
+      "R2": 0.271,
+      "R3": 0.792
+     },
+     "patron": "tripod",
+     "error_patron": 0.01,
+     "errores_todos": {
+      "tripod": 0.01,
+      "ripple": 0.115,
+      "wave": 0.236,
+      "tetrapod": 0.135
+     },
+     "factor_apoyo_medio": 0.562
+    },
+    "froude": 0.031855249745158,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 25
+   },
+   "uso": {
+    "segundos": 413,
+    "turnos": 15,
+    "herramientas": 14,
+    "look": 2,
+    "measure": 0,
+    "bpy": 2,
+    "imagenes_vistas": 2,
+    "coste_usd": 0.7161021000000001,
+    "tokens_ent": 708570,
+    "tokens_sal": 40315,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c1_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 16,
+    "duracion_ciclo_s": 0.6666666666666666,
+    "velocidad_declarada_ms": 1.5085714285714287,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.00010598043820343484,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.40539870387874544
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 3,
+     "cuadros_tiron": [
+      3,
+      6,
+      11
+     ],
+     "salto_max_cm": 1.8245297578658775,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 5.106493229742308,
+     "acel_p99_max_cm_cuadro2": 13.598402590712833
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 16,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.438,
+      "L2": 0.375,
+      "L3": 0.438,
+      "R1": 0.375,
+      "R2": 0.438,
+      "R3": 0.375
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.188,
+      "L2": 0.719,
+      "L3": 0.188,
+      "R1": 0.719,
+      "R2": 0.188,
+      "R3": 0.719
+     },
+     "patron": "tripod",
+     "error_patron": 0.016,
+     "errores_todos": {
+      "tripod": 0.016,
+      "ripple": 0.116,
+      "wave": 0.245,
+      "tetrapod": 0.134
+     },
+     "factor_apoyo_medio": 0.406
+    },
+    "froude": 0.28998314922299195,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 17
+   },
+   "uso": {
+    "segundos": 826,
+    "turnos": 41,
+    "herramientas": 40,
+    "look": 3,
+    "measure": 5,
+    "bpy": 3,
+    "imagenes_vistas": 3,
+    "coste_usd": 1.5311798,
+    "tokens_ent": 2859235,
+    "tokens_sal": 80119,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c1_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 40,
+    "duracion_ciclo_s": 1.6666666666666667,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.2962561060311357,
+     "por_pie_cm_por_paso": {
+      "L1": 0.26,
+      "L2": 0.0,
+      "L3": 1.11,
+      "R1": 0.02,
+      "R2": 0.0,
+      "R3": 0.69
+     },
+     "pasos_en_ciclo": {
+      "L1": 2,
+      "L2": 1,
+      "L3": 1,
+      "R1": 2,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.7725253701210022,
+     "cuadros_pct": 2.5
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.0024358194912110775
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 3,
+     "cuadros_tiron": [
+      17,
+      19,
+      29
+     ],
+     "salto_max_cm": 4.292699311722031,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 3.5045320644292848,
+     "acel_p99_max_cm_cuadro2": 14.539248095006647
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 95.0,
+     "cuadros_evaluados": 40,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "head",
+     "recorrido_golpe_m": 0.8355099971179403,
+     "recorrido_pct_altura": 63.82811284323455,
+     "cuadro_vel_pico": 17,
+     "cuadro_golpe": 21,
+     "cuadro_anticipacion": 14,
+     "anticipacion_m": 0.47281332412175164,
+     "anticipacion_pct_recorrido": 56.589786567809256,
+     "cuadros_anticipacion_a_pico": 3,
+     "vel_pico_ms": 4.799040585989488,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 19,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 41
+   },
+   "uso": {
+    "segundos": 895,
+    "turnos": 21,
+    "herramientas": 20,
+    "look": 8,
+    "measure": 0,
+    "bpy": 2,
+    "imagenes_vistas": 3,
+    "coste_usd": 1.3153164000000004,
+    "tokens_ent": 1479003,
+    "tokens_sal": 76096,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c3_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 24,
+    "duracion_ciclo_s": 1.0,
+    "velocidad_declarada_ms": 0.64,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.00025928091539212275,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.1023775024805218
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.8900993813483307,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 7.631602025866843,
+     "acel_p99_max_cm_cuadro2": 12.65071313451582
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 24,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.708,
+      "FR": 0.708,
+      "HL": 0.75,
+      "HR": 0.708
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.625,
+      "FR": 0.125,
+      "HL": 0.354,
+      "HR": 0.875
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.008,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.008,
+      "diagonal_sequence_walk": 0.245,
+      "trot": 0.12,
+      "pace": 0.13,
+      "canter": 0.078,
+      "transverse_gallop": 0.195,
+      "rotary_gallop": 0.195,
+      "bound": 0.245
+     },
+     "factor_apoyo_medio": 0.719
+    },
+    "froude": 0.03630722864867261,
+    "brazos_amplitud_y_cm": {
+     "AL": 72.6,
+     "AR": 72.7
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 25
+   },
+   "uso": {
+    "segundos": 1021,
+    "turnos": 77,
+    "herramientas": 76,
+    "look": 6,
+    "measure": 2,
+    "bpy": 2,
+    "imagenes_vistas": 3,
+    "coste_usd": 2.1118118000000003,
+    "tokens_ent": 5169786,
+    "tokens_sal": 102410,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c3_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 14,
+    "duracion_ciclo_s": 0.5833333333333334,
+    "velocidad_declarada_ms": 2.6,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.9473150505775172,
+     "por_pie_cm_por_paso": {
+      "FL": 0.95,
+      "FR": 0.97,
+      "HL": 0.92,
+      "HR": 0.95
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.002602382664917968,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.16352868291765585
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.9947340387261292,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 8.592846316522182,
+     "acel_p99_max_cm_cuadro2": 11.839649558060863
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 14,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.357,
+      "FR": 0.357,
+      "HL": 0.357,
+      "HR": 0.357
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.143,
+      "FR": 0.643,
+      "HL": 0.643,
+      "HR": 0.143
+     },
+     "patron": "trot",
+     "error_patron": 0.0,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.125,
+      "diagonal_sequence_walk": 0.125,
+      "trot": 0.0,
+      "pace": 0.25,
+      "canter": 0.083,
+      "transverse_gallop": 0.2,
+      "rotary_gallop": 0.25,
+      "bound": 0.25
+     },
+     "factor_apoyo_medio": 0.357
+    },
+    "froude": 0.5992110978150069,
+    "brazos_amplitud_y_cm": {
+     "AL": 55.0,
+     "AR": 55.0
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 15
+   },
+   "uso": {
+    "segundos": 1325,
+    "turnos": 74,
+    "herramientas": 73,
+    "look": 8,
+    "measure": 1,
+    "bpy": 2,
+    "imagenes_vistas": 5,
+    "coste_usd": 2.5289377000000006,
+    "tokens_ent": 4588743,
+    "tokens_sal": 135586,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c3_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 60,
+    "duracion_ciclo_s": 2.5,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.006130053033474063,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.02,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 1.529521114207455e-05
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.8361666746761705,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 4.225130762146214,
+     "acel_p99_max_cm_cuadro2": 32.1700243340363
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 60,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "hand_end.R",
+     "recorrido_golpe_m": 2.199971308596192,
+     "recorrido_pct_altura": 91.70368105861574,
+     "cuadro_vel_pico": 25,
+     "cuadro_golpe": 28,
+     "cuadro_anticipacion": 15,
+     "anticipacion_m": 1.3138850816842427,
+     "anticipacion_pct_recorrido": 59.72282804554558,
+     "cuadros_anticipacion_a_pico": 10,
+     "vel_pico_ms": 16.21399294758265,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 32,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 61
+   },
+   "uso": {
+    "segundos": 664,
+    "turnos": 28,
+    "herramientas": 27,
+    "look": 6,
+    "measure": 0,
+    "bpy": 3,
+    "imagenes_vistas": 5,
+    "coste_usd": 1.0728069999999998,
+    "tokens_ent": 1733920,
+    "tokens_sal": 57133,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c5_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 28,
+    "duracion_ciclo_s": 1.1666666666666667,
+    "velocidad_declarada_ms": 0.6342857142857142,
+    "banderas": [
+     "deslizamiento"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 2.527001005755426,
+     "por_pie_cm_por_paso": {
+      "LL": 4.19,
+      "LR": 3.16,
+      "HL": 1.51,
+      "HR": 1.25
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.06129220128059387,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.27989012388778584
+    },
+    "cierre": {
+     "error_max_cm": 3.424026159368771e-05,
+     "error_pct_altura": 1.557083292118586e-05
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.8886676698244046,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 9.031732746584387,
+     "acel_p99_max_cm_cuadro2": 11.882859132003194
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 71.42857142857143,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 96.42857142857143,
+     "cuadros_evaluados": 28,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.786,
+      "HR": 0.786,
+      "FL": 0.714,
+      "FR": 0.714
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.375,
+      "HR": 0.875,
+      "FL": 0.125,
+      "FR": 0.625
+     },
+     "patron": "diagonal_sequence_walk",
+     "error_patron": 0.0,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.25,
+      "diagonal_sequence_walk": 0.0,
+      "trot": 0.125,
+      "pace": 0.125,
+      "canter": 0.208,
+      "transverse_gallop": 0.2,
+      "rotary_gallop": 0.2,
+      "bound": 0.25
+     },
+     "factor_apoyo_medio": 0.75
+    },
+    "froude": 0.03905813963855528,
+    "brazos_amplitud_y_cm": {
+     "AL": 59.4,
+     "AR": 59.0
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 29
+   },
+   "uso": {
+    "segundos": 1062,
+    "turnos": 49,
+    "herramientas": 48,
+    "look": 2,
+    "measure": 5,
+    "bpy": 5,
+    "imagenes_vistas": 2,
+    "coste_usd": 2.2515932000000003,
+    "tokens_ent": 3856648,
+    "tokens_sal": 123476,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c5_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 14,
+    "duracion_ciclo_s": 0.5833333333333334,
+    "velocidad_declarada_ms": 2.2,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.11375395693583,
+     "por_pie_cm_por_paso": {
+      "LL": 1.07,
+      "LR": 0.92,
+      "HL": 1.23,
+      "HR": 1.24
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.327304527828736
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 2,
+     "cuadros_tiron": [
+      4,
+      11
+     ],
+     "salto_max_cm": 2.8300279053659416,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 22.440591708106673,
+     "acel_p99_max_cm_cuadro2": 29.69461458708188
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 50.0,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 85.71428571428571,
+     "cuadros_evaluados": 14,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.643,
+      "HR": 0.571,
+      "FL": 0.5,
+      "FR": 0.5
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.286,
+      "HR": 0.821,
+      "FL": 0.571,
+      "FR": 0.071
+     },
+     "patron": "canter",
+     "error_patron": 0.074,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.013,
+      "diagonal_sequence_walk": 0.241,
+      "trot": 0.116,
+      "pace": 0.134,
+      "canter": 0.074,
+      "transverse_gallop": 0.191,
+      "rotary_gallop": 0.191,
+      "bound": 0.241
+     },
+     "factor_apoyo_medio": 0.554
+    },
+    "froude": 0.46988010290762583,
+    "brazos_amplitud_y_cm": {
+     "AL": 84.4,
+     "AR": 84.6
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 15
+   },
+   "uso": {
+    "segundos": 1631,
+    "turnos": 58,
+    "herramientas": 57,
+    "look": 9,
+    "measure": 0,
+    "bpy": 3,
+    "imagenes_vistas": 5,
+    "coste_usd": 3.1001535000000002,
+    "tokens_ent": 4465239,
+    "tokens_sal": 177382,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "sonnet/c5_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 46,
+    "duracion_ciclo_s": 1.9166666666666667,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.5325442152362283,
+     "por_pie_cm_por_paso": {
+      "LL": 1.12,
+      "LR": 0.73,
+      "HL": 0.35,
+      "HR": 0.32
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 2,
+      "HR": 2
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.056745042093098164,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.9285383503479153
+    },
+    "cierre": {
+     "error_max_cm": 1.7120130796843854e-05,
+     "error_pct_altura": 7.78541646059293e-06
+    },
+    "suavidad": {
+     "tirones": 3,
+     "cuadros_tiron": [
+      0,
+      29,
+      32
+     ],
+     "salto_max_cm": 3.2079729422698593,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 3.425070105562775,
+     "acel_p99_max_cm_cuadro2": 50.24649173371829
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 15.217391304347828,
+     "modo": "biped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 11,
+     "familia": "biped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "fingers.R",
+     "recorrido_golpe_m": 2.5272904452699456,
+     "recorrido_pct_altura": 114.92907891177562,
+     "cuadro_vel_pico": 26,
+     "cuadro_golpe": 32,
+     "cuadro_anticipacion": 23,
+     "anticipacion_m": 2.417920388682952,
+     "anticipacion_pct_recorrido": 95.67243817220574,
+     "cuadros_anticipacion_a_pico": 3,
+     "vel_pico_ms": 18.33412752395467,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 14,
+     "vuelve_inicio_cm": 1.7120130796843854e-05,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 47
+   },
+   "uso": {
+    "segundos": 1448,
+    "turnos": 51,
+    "herramientas": 50,
+    "look": 9,
+    "measure": 0,
+    "bpy": 3,
+    "imagenes_vistas": 7,
+    "coste_usd": 2.8217338999999995,
+    "tokens_ent": 6219919,
+    "tokens_sal": 141463,
+    "codigo": 0,
+    "modelos": [
+     "claude-sonnet-5-5"
+    ]
+   }
+  },
+  "opus/c1_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 32,
+    "duracion_ciclo_s": 1.3333333333333333,
+    "velocidad_declarada_ms": 0.3214285714285714,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0002753108623174552,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.5208296970522497
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 2.7263699937179654e-05,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 2.521809874850568,
+     "acel_p99_max_cm_cuadro2": 3.6763748468287463
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 32,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.562,
+      "L2": 0.562,
+      "L3": 0.562,
+      "R1": 0.531,
+      "R2": 0.562,
+      "R3": 0.594
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.766,
+      "L2": 0.234,
+      "L3": 0.703,
+      "R1": 0.25,
+      "R2": 0.734,
+      "R3": 0.219
+     },
+     "patron": "tripod",
+     "error_patron": 0.016,
+     "errores_todos": {
+      "tripod": 0.016,
+      "ripple": 0.127,
+      "wave": 0.262,
+      "tetrapod": 0.155
+     },
+     "factor_apoyo_medio": 0.562
+    },
+    "froude": 0.013164669537539782,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 33
+   },
+   "uso": {
+    "segundos": 800,
+    "turnos": 28,
+    "herramientas": 27,
+    "look": 3,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 3,
+    "coste_usd": 2.5382172000000005,
+    "tokens_ent": 1818024,
+    "tokens_sal": 69358,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c1_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 12,
+    "duracion_ciclo_s": 0.5,
+    "velocidad_declarada_ms": 1.5,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.00018271639422028337,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.00017633392417337745,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.2793670903580884
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.058589120847062234,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 5.451655826338249,
+     "acel_p99_max_cm_cuadro2": 7.008115236956461
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 12,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.417,
+      "L2": 0.333,
+      "L3": 0.417,
+      "R1": 0.333,
+      "R2": 0.417,
+      "R3": 0.333
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.167,
+      "L2": 0.708,
+      "L3": 0.167,
+      "R1": 0.708,
+      "R2": 0.167,
+      "R3": 0.708
+     },
+     "patron": "tripod",
+     "error_patron": 0.021,
+     "errores_todos": {
+      "tripod": 0.021,
+      "ripple": 0.118,
+      "wave": 0.232,
+      "tetrapod": 0.132
+     },
+     "factor_apoyo_medio": 0.375
+    },
+    "froude": 0.28669724770642196,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 13
+   },
+   "uso": {
+    "segundos": 1131,
+    "turnos": 54,
+    "herramientas": 53,
+    "look": 2,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 6,
+    "coste_usd": 4.191752999999999,
+    "tokens_ent": 4428516,
+    "tokens_sal": 102945,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c1_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 60,
+    "duracion_ciclo_s": 2.5,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0013005625483626694,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 2,
+      "L2": 1,
+      "L3": 1,
+      "R1": 2,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.00025831596720612043
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.31524921679576845,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 1.8523869113565308,
+     "acel_p99_max_cm_cuadro2": 12.20460576520812
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 60,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "head",
+     "recorrido_golpe_m": 0.8649786986590944,
+     "recorrido_pct_altura": 66.07935054691325,
+     "cuadro_vel_pico": 22,
+     "cuadro_golpe": 30,
+     "cuadro_anticipacion": 19,
+     "anticipacion_m": 0.3831365436327414,
+     "anticipacion_pct_recorrido": 44.29433282307259,
+     "cuadros_anticipacion_a_pico": 3,
+     "vel_pico_ms": 3.9267632535132257,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 30,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 61
+   },
+   "uso": {
+    "segundos": 1361,
+    "turnos": 95,
+    "herramientas": 94,
+    "look": 3,
+    "measure": 1,
+    "bpy": 2,
+    "imagenes_vistas": 7,
+    "coste_usd": 5.375929600000001,
+    "tokens_ent": 7325428,
+    "tokens_sal": 117127,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c3_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 32,
+    "duracion_ciclo_s": 1.3333333333333333,
+    "velocidad_declarada_ms": 0.6400000000000001,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.00023848329103438878,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.0024868943158118384
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.7912799741380668,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 10.345772111436274,
+     "acel_p99_max_cm_cuadro2": 18.965355678449562
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 32,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.719,
+      "FR": 0.719,
+      "HL": 0.75,
+      "HR": 0.719
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.625,
+      "FR": 0.125,
+      "HL": 0.359,
+      "HR": 0.875
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.006,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.006,
+      "diagonal_sequence_walk": 0.246,
+      "trot": 0.121,
+      "pace": 0.129,
+      "canter": 0.079,
+      "transverse_gallop": 0.196,
+      "rotary_gallop": 0.196,
+      "bound": 0.246
+     },
+     "factor_apoyo_medio": 0.727
+    },
+    "froude": 0.036307228648672626,
+    "brazos_amplitud_y_cm": {
+     "AL": 64.5,
+     "AR": 64.7
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 33
+   },
+   "uso": {
+    "segundos": 2343,
+    "turnos": 105,
+    "herramientas": 104,
+    "look": 4,
+    "measure": 1,
+    "bpy": 1,
+    "imagenes_vistas": 2,
+    "coste_usd": 8.771604399999998,
+    "tokens_ent": 10497017,
+    "tokens_sal": 217717,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c3_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 16,
+    "duracion_ciclo_s": 0.6666666666666666,
+    "velocidad_declarada_ms": 3.6,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.15250193064921558,
+     "por_pie_cm_por_paso": {
+      "FL": 0.11,
+      "FR": 0.11,
+      "HL": 0.19,
+      "HR": 0.19
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 4.887340310233412e-07,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 12.5,
+     "altura_media_punto_mas_bajo_cm": 0.7673130694517027
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 1,
+     "cuadros_tiron": [
+      13
+     ],
+     "salto_max_cm": 1.2063815411927332,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 13.071810776070341,
+     "acel_p99_max_cm_cuadro2": 20.93091915002813
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 21.428571428571427,
+     "cuadros_evaluados": 14,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.312,
+      "FR": 0.312,
+      "HL": 0.375,
+      "HR": 0.312
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.562,
+      "FR": 0.625,
+      "HL": 0.156,
+      "HR": 0.25
+     },
+     "patron": "transverse_gallop",
+     "error_patron": 0.055,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.211,
+      "diagonal_sequence_walk": 0.223,
+      "trot": 0.211,
+      "pace": 0.239,
+      "canter": 0.128,
+      "transverse_gallop": 0.055,
+      "rotary_gallop": 0.066,
+      "bound": 0.055
+     },
+     "factor_apoyo_medio": 0.328
+    },
+    "froude": 1.1487834064619067,
+    "brazos_amplitud_y_cm": {
+     "AL": 49.1,
+     "AR": 50.5
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 17
+   },
+   "uso": {
+    "segundos": 2335,
+    "turnos": 61,
+    "herramientas": 120,
+    "look": 5,
+    "measure": 2,
+    "bpy": 1,
+    "imagenes_vistas": 7,
+    "coste_usd": 8.841799799999999,
+    "tokens_ent": 11394322,
+    "tokens_sal": 212558,
+    "codigo": 1,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c3_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 48,
+    "duracion_ciclo_s": 2.0,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0004896159931031807,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 5.551534953222396e-05
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.5533829398728195,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 3.019583087995801,
+     "acel_p99_max_cm_cuadro2": 14.403075858714775
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 48,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "hand_end.L",
+     "recorrido_golpe_m": 2.0563599503743033,
+     "recorrido_pct_altura": 85.7173801740018,
+     "cuadro_vel_pico": 21,
+     "cuadro_golpe": 26,
+     "cuadro_anticipacion": 15,
+     "anticipacion_m": 1.4341394746560097,
+     "anticipacion_pct_recorrido": 69.74165560824915,
+     "cuadros_anticipacion_a_pico": 6,
+     "vel_pico_ms": 9.942440310877496,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 22,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 49
+   },
+   "uso": {
+    "segundos": 1501,
+    "turnos": 65,
+    "herramientas": 64,
+    "look": 3,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 11,
+    "coste_usd": 5.843251199999999,
+    "tokens_ent": 7937438,
+    "tokens_sal": 130134,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c5_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 32,
+    "duracion_ciclo_s": 1.3333333333333333,
+    "velocidad_declarada_ms": 0.5,
+    "banderas": [
+     "deslizamiento"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 2.965714260051061,
+     "por_pie_cm_por_paso": {
+      "LL": 4.47,
+      "LR": 3.93,
+      "HL": 1.77,
+      "HR": 1.7
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.03555795119609684,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.024828082746353175
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.400593621322157,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 8.55748483557174,
+     "acel_p99_max_cm_cuadro2": 15.848976673545037
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 71.875,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 32,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.75,
+      "HR": 0.719,
+      "FL": 0.719,
+      "FR": 0.719
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.359,
+      "HR": 0.875,
+      "FL": 0.625,
+      "FR": 0.125
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.006,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.006,
+      "diagonal_sequence_walk": 0.246,
+      "trot": 0.121,
+      "pace": 0.129,
+      "canter": 0.079,
+      "transverse_gallop": 0.196,
+      "rotary_gallop": 0.196,
+      "bound": 0.246
+     },
+     "factor_apoyo_medio": 0.727
+    },
+    "froude": 0.024270666472501333,
+    "brazos_amplitud_y_cm": {
+     "AL": 54.2,
+     "AR": 54.2
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 33
+   },
+   "uso": {
+    "segundos": 1832,
+    "turnos": 77,
+    "herramientas": 76,
+    "look": 2,
+    "measure": 0,
+    "bpy": 2,
+    "imagenes_vistas": 2,
+    "coste_usd": 7.056659599999998,
+    "tokens_ent": 8698296,
+    "tokens_sal": 173754,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c5_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 16,
+    "duracion_ciclo_s": 0.6666666666666666,
+    "velocidad_declarada_ms": 3.4,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.5224848582591415,
+     "por_pie_cm_por_paso": {
+      "LL": 2.31,
+      "LR": 1.24,
+      "HL": 1.45,
+      "HR": 1.09
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 6.25,
+     "altura_media_punto_mas_bajo_cm": 0.5355649773264304
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.21645970136189488,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 11.050190639233426,
+     "acel_p99_max_cm_cuadro2": 19.624689279311518
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 31.25,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 20.0,
+     "cuadros_evaluados": 15,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.312,
+      "HR": 0.25,
+      "FL": 0.312,
+      "FR": 0.312
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.125,
+      "HR": 0.281,
+      "FL": 0.562,
+      "FR": 0.688
+     },
+     "patron": "transverse_gallop",
+     "error_patron": 0.039,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.18,
+      "diagonal_sequence_walk": 0.182,
+      "trot": 0.18,
+      "pace": 0.223,
+      "canter": 0.096,
+      "transverse_gallop": 0.039,
+      "rotary_gallop": 0.073,
+      "bound": 0.07
+     },
+     "factor_apoyo_medio": 0.297
+    },
+    "froude": 1.1222756176884614,
+    "brazos_amplitud_y_cm": {
+     "AL": 108.2,
+     "AR": 108.2
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 17
+   },
+   "uso": {
+    "segundos": 1814,
+    "turnos": 58,
+    "herramientas": 57,
+    "look": 5,
+    "measure": 1,
+    "bpy": 1,
+    "imagenes_vistas": 4,
+    "coste_usd": 6.5888282,
+    "tokens_ent": 5881482,
+    "tokens_sal": 176128,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "opus/c5_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 54,
+    "duracion_ciclo_s": 2.25,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.5324564226377728,
+     "por_pie_cm_por_paso": {
+      "LL": 0.07,
+      "LR": 0.52,
+      "HL": 1.31,
+      "HR": 0.22
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.026410608552396297,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.012823826788614193
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.627541665097729,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 2.3884921660476635,
+     "acel_p99_max_cm_cuadro2": 16.957261086409087
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 100.0,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 54,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "fingers.R",
+     "recorrido_golpe_m": 1.961350064898295,
+     "recorrido_pct_altura": 89.19281786713485,
+     "cuadro_vel_pico": 25,
+     "cuadro_golpe": 30,
+     "cuadro_anticipacion": 20,
+     "anticipacion_m": 1.1171642804436819,
+     "anticipacion_pct_recorrido": 56.95894376211785,
+     "cuadros_anticipacion_a_pico": 5,
+     "vel_pico_ms": 9.005199166295744,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 24,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 55
+   },
+   "uso": {
+    "segundos": 2259,
+    "turnos": 50,
+    "herramientas": 49,
+    "look": 4,
+    "measure": 3,
+    "bpy": 2,
+    "imagenes_vistas": 3,
+    "coste_usd": 7.775356199999998,
+    "tokens_ent": 6041760,
+    "tokens_sal": 224843,
+    "codigo": 0,
+    "modelos": [
+     "claude-opus-5-5"
+    ]
+   }
+  },
+  "fable/c1_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 28,
+    "duracion_ciclo_s": 1.1666666666666667,
+    "velocidad_declarada_ms": 0.42857142857142855,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.004403998046106679,
+     "por_pie_cm_por_paso": {
+      "L1": 0.01,
+      "L2": 0.0,
+      "L3": 0.01,
+      "R1": 0.0,
+      "R2": 0.01,
+      "R3": 0.01
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.22185575688646558
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.19259407258929215,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 2.791987187833431,
+     "acel_p99_max_cm_cuadro2": 4.363673915777526
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 28,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.607,
+      "L2": 0.536,
+      "L3": 0.607,
+      "R1": 0.536,
+      "R2": 0.607,
+      "R3": 0.571
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.286,
+      "L2": 0.786,
+      "L3": 0.286,
+      "R1": 0.786,
+      "R2": 0.286,
+      "R3": 0.804
+     },
+     "patron": "tripod",
+     "error_patron": 0.005,
+     "errores_todos": {
+      "tripod": 0.005,
+      "ripple": 0.109,
+      "wave": 0.244,
+      "tetrapod": 0.136
+     },
+     "factor_apoyo_medio": 0.577
+    },
+    "froude": 0.023403856955626284,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 29
+   },
+   "uso": {
+    "segundos": 841,
+    "turnos": 29,
+    "herramientas": 28,
+    "look": 2,
+    "measure": 1,
+    "bpy": 1,
+    "imagenes_vistas": 2,
+    "coste_usd": 4.850247800000001,
+    "tokens_ent": 1958923,
+    "tokens_sal": 69916,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c1_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 12,
+    "duracion_ciclo_s": 0.5,
+    "velocidad_declarada_ms": 2.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 4.625090395312616e-05,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.1999962298820416
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 9.100279697721998e-06,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 5.343447206617135,
+     "acel_p99_max_cm_cuadro2": 17.178532022241153
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 12,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "hexapod",
+     "pies": {
+      "L1": "L1",
+      "L2": "L2",
+      "L3": "L3",
+      "R1": "R1",
+      "R2": "R2",
+      "R3": "R3"
+     },
+     "factor_apoyo": {
+      "L1": 0.333,
+      "L2": 0.333,
+      "L3": 0.333,
+      "R1": 0.333,
+      "R2": 0.333,
+      "R3": 0.333
+     },
+     "apoyos_por_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "fases_centro_apoyo": {
+      "L1": 0.958,
+      "L2": 0.458,
+      "L3": 0.958,
+      "R1": 0.458,
+      "R2": 0.958,
+      "R3": 0.458
+     },
+     "patron": "tripod",
+     "error_patron": 0.0,
+     "errores_todos": {
+      "tripod": 0.0,
+      "ripple": 0.111,
+      "wave": 0.228,
+      "tetrapod": 0.139
+     },
+     "factor_apoyo_medio": 0.333
+    },
+    "froude": 0.509683995922528,
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 13
+   },
+   "uso": {
+    "segundos": 766,
+    "turnos": 20,
+    "herramientas": 19,
+    "look": 2,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 2,
+    "coste_usd": 4.496041,
+    "tokens_ent": 1187135,
+    "tokens_sal": 66209,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c1_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 46,
+    "duracion_ciclo_s": 1.9166666666666667,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0004451280800846443,
+     "por_pie_cm_por_paso": {
+      "L1": 0.0,
+      "L2": 0.0,
+      "L3": 0.0,
+      "R1": 0.0,
+      "R2": 0.0,
+      "R3": 0.0
+     },
+     "pasos_en_ciclo": {
+      "L1": 1,
+      "L2": 1,
+      "L3": 1,
+      "R1": 1,
+      "R2": 1,
+      "R3": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.0002493407350812049
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.2212987447966032,
+     "umbral_salto_cm": 0.6545,
+     "acel_p99_mediana_cm_cuadro2": 1.3873499154725661,
+     "acel_p99_max_cm_cuadro2": 13.963662421611936
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 46,
+     "familia": "hexapod",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "head",
+     "recorrido_golpe_m": 0.6999702516669724,
+     "recorrido_pct_altura": 53.473663228951295,
+     "cuadro_vel_pico": 21,
+     "cuadro_golpe": 26,
+     "cuadro_anticipacion": 18,
+     "anticipacion_m": 0.2693683374032636,
+     "anticipacion_pct_recorrido": 38.482826486092165,
+     "cuadros_anticipacion_a_pico": 3,
+     "vel_pico_ms": 4.4738222976646345,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 20,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 47
+   },
+   "uso": {
+    "segundos": 1181,
+    "turnos": 29,
+    "herramientas": 28,
+    "look": 2,
+    "measure": 2,
+    "bpy": 1,
+    "imagenes_vistas": 2,
+    "coste_usd": 6.6747217999999995,
+    "tokens_ent": 1458354,
+    "tokens_sal": 106659,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c3_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 24,
+    "duracion_ciclo_s": 1.0,
+    "velocidad_declarada_ms": 0.9317647058823529,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.25123912487706923,
+     "por_pie_cm_por_paso": {
+      "FL": 0.27,
+      "FR": 0.25,
+      "HL": 0.23,
+      "HR": 0.25
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.01066812491240891
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.30266910921789847,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 4.47555789766529,
+     "acel_p99_max_cm_cuadro2": 8.064866752882285
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 24,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.667,
+      "FR": 0.667,
+      "HL": 0.708,
+      "HR": 0.667
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.604,
+      "FR": 0.104,
+      "HL": 0.333,
+      "HR": 0.854
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.008,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.008,
+      "diagonal_sequence_walk": 0.245,
+      "trot": 0.12,
+      "pace": 0.13,
+      "canter": 0.078,
+      "transverse_gallop": 0.195,
+      "rotary_gallop": 0.195,
+      "bound": 0.245
+     },
+     "factor_apoyo_medio": 0.677
+    },
+    "froude": 0.07695656314568344,
+    "brazos_amplitud_y_cm": {
+     "AL": 52.9,
+     "AR": 52.9
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 25
+   },
+   "uso": {
+    "segundos": 1807,
+    "turnos": 38,
+    "herramientas": 37,
+    "look": 5,
+    "measure": 0,
+    "bpy": 1,
+    "imagenes_vistas": 4,
+    "coste_usd": 10.333065600000007,
+    "tokens_ent": 4461541,
+    "tokens_sal": 155035,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c3_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 12,
+    "duracion_ciclo_s": 0.5,
+    "velocidad_declarada_ms": 5.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.0009600679205687228,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.0,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 16.666666666666664,
+     "altura_media_punto_mas_bajo_cm": 0.7258983294984016
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.0,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 15.274150487607175,
+     "acel_p99_max_cm_cuadro2": 19.448951981550227
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 20.0,
+     "cuadros_evaluados": 10,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "FL": "FL",
+      "FR": "FR",
+      "HL": "HL",
+      "HR": "HR"
+     },
+     "factor_apoyo": {
+      "FL": 0.167,
+      "FR": 0.167,
+      "HL": 0.167,
+      "HR": 0.167
+     },
+     "apoyos_por_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "fases_centro_apoyo": {
+      "FL": 0.708,
+      "FR": 0.542,
+      "HL": 0.292,
+      "HR": 0.208
+     },
+     "patron": "transverse_gallop",
+     "error_patron": 0.063,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.187,
+      "diagonal_sequence_walk": 0.229,
+      "trot": 0.188,
+      "pace": 0.229,
+      "canter": 0.104,
+      "transverse_gallop": 0.063,
+      "rotary_gallop": 0.075,
+      "bound": 0.071
+     },
+     "factor_apoyo_medio": 0.167
+    },
+    "froude": 2.216017373576209,
+    "brazos_amplitud_y_cm": {
+     "AL": 64.1,
+     "AR": 59.4
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 13
+   },
+   "uso": {
+    "segundos": 1795,
+    "turnos": 55,
+    "herramientas": 54,
+    "look": 1,
+    "measure": 2,
+    "bpy": 1,
+    "imagenes_vistas": 6,
+    "coste_usd": 11.1565544,
+    "tokens_ent": 5591884,
+    "tokens_sal": 162776,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c3_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 66,
+    "duracion_ciclo_s": 2.75,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 0.04275934976531216,
+     "por_pie_cm_por_paso": {
+      "FL": 0.0,
+      "FR": 0.17,
+      "HL": 0.0,
+      "HR": 0.0
+     },
+     "pasos_en_ciclo": {
+      "FL": 1,
+      "FR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 4.0156942304747645e-05,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 1.4587473112276877e-05
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.4367503853868156,
+     "umbral_salto_cm": 1.1995,
+     "acel_p99_mediana_cm_cuadro2": 1.6172254723221775,
+     "acel_p99_max_cm_cuadro2": 36.99687156915085
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 100.0,
+     "cuadros_evaluados": 66,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "hand_end.L",
+     "recorrido_golpe_m": 2.0558198973069173,
+     "recorrido_pct_altura": 85.69486858303115,
+     "cuadro_vel_pico": 30,
+     "cuadro_golpe": 37,
+     "cuadro_anticipacion": 15,
+     "anticipacion_m": 1.4740242863773585,
+     "anticipacion_pct_recorrido": 71.70006907260216,
+     "cuadros_anticipacion_a_pico": 15,
+     "vel_pico_ms": 13.29984690608076,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 29,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 67
+   },
+   "uso": {
+    "segundos": 1622,
+    "turnos": 50,
+    "herramientas": 49,
+    "look": 3,
+    "measure": 1,
+    "bpy": 1,
+    "imagenes_vistas": 3,
+    "coste_usd": 10.128711000000001,
+    "tokens_ent": 5767777,
+    "tokens_sal": 140551,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c5_walk": {
+   "metricas": {
+    "accion": "walk",
+    "cuadros_ciclo": 32,
+    "duracion_ciclo_s": 1.3333333333333333,
+    "velocidad_declarada_ms": 0.75,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.2281609536755174,
+     "por_pie_cm_por_paso": {
+      "LL": 1.02,
+      "LR": 0.82,
+      "HL": 1.49,
+      "HR": 1.59
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.059797242283821106,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 0.12223041776451282
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.9644716445590239,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 6.759876886750843,
+     "acel_p99_max_cm_cuadro2": 8.449723566853176
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 71.875,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 93.75,
+     "cuadros_evaluados": 32,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.75,
+      "HR": 0.719,
+      "FL": 0.719,
+      "FR": 0.719
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.359,
+      "HR": 0.875,
+      "FL": 0.625,
+      "FR": 0.125
+     },
+     "patron": "lateral_sequence_walk",
+     "error_patron": 0.006,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.006,
+      "diagonal_sequence_walk": 0.246,
+      "trot": 0.121,
+      "pace": 0.129,
+      "canter": 0.079,
+      "transverse_gallop": 0.196,
+      "rotary_gallop": 0.196,
+      "bound": 0.246
+     },
+     "factor_apoyo_medio": 0.727
+    },
+    "froude": 0.054608999563127994,
+    "brazos_amplitud_y_cm": {
+     "AL": 75.0,
+     "AR": 75.0
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 33
+   },
+   "uso": {
+    "segundos": 1963,
+    "turnos": 56,
+    "herramientas": 55,
+    "look": 2,
+    "measure": 1,
+    "bpy": 1,
+    "imagenes_vistas": 2,
+    "coste_usd": 12.340842799999999,
+    "tokens_ent": 6404492,
+    "tokens_sal": 180355,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c5_run": {
+   "metricas": {
+    "accion": "run",
+    "cuadros_ciclo": 14,
+    "duracion_ciclo_s": 0.5833333333333334,
+    "velocidad_declarada_ms": 3.2481203007518795,
+    "banderas": [],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.8049447224443178,
+     "por_pie_cm_por_paso": {
+      "LL": 2.2,
+      "LR": 1.41,
+      "HL": 1.71,
+      "HR": 1.9
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 1,
+      "HR": 1
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.0,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 7.142857142857142,
+     "altura_media_punto_mas_bajo_cm": 0.7158603652247361
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 0,
+     "cuadros_tiron": [],
+     "salto_max_cm": 0.8022441778427918,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 17.614280112013226,
+     "acel_p99_max_cm_cuadro2": 22.145682282936082
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 28.57142857142857,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 30.76923076923077,
+     "cuadros_evaluados": 13,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "marcha": {
+     "familia": "quadruped",
+     "pies": {
+      "HL": "LL",
+      "HR": "LR",
+      "FL": "HL",
+      "FR": "HR"
+     },
+     "factor_apoyo": {
+      "HL": 0.143,
+      "HR": 0.143,
+      "FL": 0.214,
+      "FR": 0.286
+     },
+     "apoyos_por_ciclo": {
+      "HL": 1,
+      "HR": 1,
+      "FL": 1,
+      "FR": 1
+     },
+     "fases_centro_apoyo": {
+      "HL": 0.107,
+      "HR": 0.607,
+      "FL": 0.643,
+      "FR": 0.107
+     },
+     "patron": "trot",
+     "error_patron": 0.013,
+     "errores_todos": {
+      "lateral_sequence_walk": 0.134,
+      "diagonal_sequence_walk": 0.116,
+      "trot": 0.013,
+      "pace": 0.241,
+      "canter": 0.092,
+      "transverse_gallop": 0.191,
+      "rotary_gallop": 0.241,
+      "bound": 0.241
+     },
+     "factor_apoyo_medio": 0.196
+    },
+    "froude": 1.0242498410908671,
+    "brazos_amplitud_y_cm": {
+     "AL": 99.0,
+     "AR": 99.0
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 0,
+    "f0": 1,
+    "f1": 15
+   },
+   "uso": {
+    "segundos": 1403,
+    "turnos": 29,
+    "herramientas": 28,
+    "look": 4,
+    "measure": 2,
+    "bpy": 1,
+    "imagenes_vistas": 3,
+    "coste_usd": 7.458356,
+    "tokens_ent": 2014825,
+    "tokens_sal": 117236,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  },
+  "fable/c5_attack": {
+   "metricas": {
+    "accion": "attack",
+    "cuadros_ciclo": 66,
+    "duracion_ciclo_s": 2.75,
+    "velocidad_declarada_ms": 0.0,
+    "banderas": [
+     "tirones"
+    ],
+    "avisos": [],
+    "deslizamiento": {
+     "cm_por_paso": 1.737378448803289,
+     "por_pie_cm_por_paso": {
+      "LL": 0.0,
+      "LR": 0.82,
+      "HL": 2.42,
+      "HR": 2.38
+     },
+     "pasos_en_ciclo": {
+      "LL": 1,
+      "LR": 1,
+      "HL": 2,
+      "HR": 2
+     },
+     "nota": "suma del desplazamiento horizontal de los vértices del pie que siguen en el suelo entre cuadros, por apoyo"
+    },
+    "penetracion": {
+     "max_cm": 0.017089457833208144,
+     "cuadros_pct": 0.0
+    },
+    "flotacion": {
+     "pct_cuadros_sin_apoyo": 0.0,
+     "altura_media_punto_mas_bajo_cm": 1.0035676255938597
+    },
+    "cierre": {
+     "error_max_cm": 0.0,
+     "error_pct_altura": 0.0
+    },
+    "suavidad": {
+     "tirones": 1,
+     "cuadros_tiron": [
+      39
+     ],
+     "salto_max_cm": 5.506489728511834,
+     "umbral_salto_cm": 1.0995,
+     "acel_p99_mediana_cm_cuadro2": 4.032690304682669,
+     "acel_p99_max_cm_cuadro2": 63.89984050797373
+    },
+    "modo_gorila": {
+     "mano_en_suelo_pct": 42.42424242424242,
+     "modo": "quadruped"
+    },
+    "estabilidad": {
+     "cm_dentro_pct": 95.0,
+     "cuadros_evaluados": 40,
+     "familia": "quadruped",
+     "nota": "CM = centroide de los vértices deformados; apoyo = casco convexo de los vértices a < 2 cm del suelo"
+    },
+    "ataque": {
+     "efector": "fingers.L",
+     "recorrido_golpe_m": 2.6863051353638654,
+     "recorrido_pct_altura": 122.16030629212668,
+     "cuadro_vel_pico": 36,
+     "cuadro_golpe": 44,
+     "cuadro_anticipacion": 32,
+     "anticipacion_m": 2.611643643728842,
+     "anticipacion_pct_recorrido": 97.22066228991852,
+     "cuadros_anticipacion_a_pico": 4,
+     "vel_pico_ms": 23.37680166368099,
+     "picos_velocidad": 1,
+     "cuadros_recuperacion": 22,
+     "vuelve_inicio_cm": 0.0,
+     "nota": "golpe = tramo de máxima velocidad del efector; anticipación = retroceso contra la dirección del golpe antes del pico"
+    },
+    "rig": {
+     "max_desplazamiento_m": 0.0001,
+     "huesos_nuevos": [],
+     "huesos_borrados": []
+    },
+    "n_banderas": 1,
+    "f0": 1,
+    "f1": 67
+   },
+   "uso": {
+    "segundos": 2383,
+    "turnos": 88,
+    "herramientas": 85,
+    "look": 5,
+    "measure": 0,
+    "bpy": 3,
+    "imagenes_vistas": 6,
+    "coste_usd": 14.311328600000001,
+    "tokens_ent": 5865756,
+    "tokens_sal": 210619,
+    "codigo": 0,
+    "modelos": [
+     "claude-fable-5-2"
+    ]
+   }
+  }
+ }
+}

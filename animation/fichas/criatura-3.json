@@ -1,0 +1,152 @@
+{
+ "id": "criatura-3",
+ "creature": "centaur (horse body with 4 legs + humanoid torso with 2 arms)",
+ "rig_from": "Claude Sonnet 5.5, task r_c3 of track R (1 R flag; tied with GPT and Opus, Sonnet wins the M tie-break: same M flag, volume 4.1 % = Opus, stretch 65 % < 85 %)",
+ "blend": "rig.blend",
+ "armature_object": "rig",
+ "mesh_object": "body",
+ "units": "metres; Blender Z up; ground plane z = 0; the creature faces -Y (forward = -Y); its left side is +X",
+ "size_m": {
+  "height": 2.399,
+  "length_y": 1.882,
+  "width_x": 1.039
+ },
+ "root_bone": "pelvis",
+ "hip_height_m": 1.15,
+ "legs": {
+  "FL": {
+   "side": "left",
+   "position": "front",
+   "chain": [
+    "fore_upper.L",
+    "fore_lower.L",
+    "fore_cannon.L",
+    "fore_hoof.L",
+    "fore_toe.L"
+   ],
+   "foot_bones": [
+    "fore_cannon.L",
+    "fore_hoof.L",
+    "fore_toe.L"
+   ]
+  },
+  "FR": {
+   "side": "right",
+   "position": "front",
+   "chain": [
+    "fore_upper.R",
+    "fore_lower.R",
+    "fore_cannon.R",
+    "fore_hoof.R",
+    "fore_toe.R"
+   ],
+   "foot_bones": [
+    "fore_cannon.R",
+    "fore_hoof.R",
+    "fore_toe.R"
+   ]
+  },
+  "HL": {
+   "side": "left",
+   "position": "hind",
+   "chain": [
+    "hind_thigh.L",
+    "hind_shin.L",
+    "hind_cannon.L",
+    "hind_hoof.L",
+    "hind_toe.L"
+   ],
+   "foot_bones": [
+    "hind_cannon.L",
+    "hind_hoof.L",
+    "hind_toe.L"
+   ]
+  },
+  "HR": {
+   "side": "right",
+   "position": "hind",
+   "chain": [
+    "hind_thigh.R",
+    "hind_shin.R",
+    "hind_cannon.R",
+    "hind_hoof.R",
+    "hind_toe.R"
+   ],
+   "foot_bones": [
+    "hind_cannon.R",
+    "hind_hoof.R",
+    "hind_toe.R"
+   ]
+  }
+ },
+ "arms": {
+  "AL": {
+   "side": "left",
+   "chain": [
+    "clavicle.L",
+    "arm_upper.L",
+    "arm_lower.L",
+    "hand.L",
+    "hand_end.L"
+   ],
+   "hand_bones": [
+    "hand.L",
+    "hand_end.L"
+   ]
+  },
+  "AR": {
+   "side": "right",
+   "chain": [
+    "clavicle.R",
+    "arm_upper.R",
+    "arm_lower.R",
+    "hand.R",
+    "hand_end.R"
+   ],
+   "hand_bones": [
+    "hand.R",
+    "hand_end.R"
+   ]
+  }
+ },
+ "hands": {},
+ "other_chains": {
+  "horse_spine": [
+   "pelvis",
+   "spine1",
+   "spine2",
+   "spine3"
+  ],
+  "human_torso": [
+   "torso1",
+   "torso2",
+   "torso3"
+  ],
+  "neck_head": [
+   "neck1",
+   "neck2",
+   "head",
+   "head_end"
+  ],
+  "tail": [
+   "tail1",
+   "tail2",
+   "tail3",
+   "tail4",
+   "tail_end"
+  ]
+ },
+ "foot_zone_m": 0.15,
+ "gait_family": "quadruped",
+ "notes": "The hoof/toe bones point down and their tails go below the ground (z = -0.14) in the rest pose; this is how the rig was built, the MESH rests on z = 0. Root bone pelvis is at the horse hip (1.2 m). The humanoid torso starts at spine3 (front of the horse body). Arms hang free at rest.",
+ "strikers": [
+  "hand_end.L",
+  "hand_end.R",
+  "fore_toe.L",
+  "fore_toe.R",
+  "hind_toe.L",
+  "hind_toe.R",
+  "head_end"
+ ],
+ "strikers_note": "bone TAILS the harness tracks to find the striking end-effector of the attack (the one that moves farthest)"
+}

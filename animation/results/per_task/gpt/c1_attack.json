@@ -1,0 +1,78 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 48,
+ "duracion_ciclo_s": 2.0,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 1.174707816420437,
+  "por_pie_cm_por_paso": {
+   "L1": 7.05,
+   "L2": 0.0,
+   "L3": 0.0,
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0
+  },
+  "pasos_en_ciclo": {
+   "L1": 1,
+   "L2": 1,
+   "L3": 1,
+   "R1": 1,
+   "R2": 1,
+   "R3": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.0,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 0.00026639523203660553
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.3117266286910879,
+  "umbral_salto_cm": 0.6545,
+  "acel_p99_mediana_cm_cuadro2": 1.0931398217156454,
+  "acel_p99_max_cm_cuadro2": 11.977044597211725
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 48,
+  "familia": "hexapod",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "toe_front.L",
+  "recorrido_golpe_m": 0.7543530557023552,
+  "recorrido_pct_altura": 57.628193712937765,
+  "cuadro_vel_pico": 17,
+  "cuadro_golpe": 20,
+  "cuadro_anticipacion": 14,
+  "anticipacion_m": 0.1320983112490981,
+  "anticipacion_pct_recorrido": 17.51147029239583,
+  "cuadros_anticipacion_a_pico": 3,
+  "vel_pico_ms": 6.018355822247445,
+  "picos_velocidad": 1,
+  "cuadros_recuperacion": 28,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 49
+}

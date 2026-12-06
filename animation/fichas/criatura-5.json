@@ -1,0 +1,118 @@
+{
+ "id": "criatura-5",
+ "creature": "brute gorilla (knuckle-walker, very massive shoulders and arms)",
+ "rig_from": "Claude Sonnet 5.5, task r_c5 of track R (1 R flag, the fewest for this creature)",
+ "blend": "rig.blend",
+ "armature_object": "rig",
+ "mesh_object": "body",
+ "units": "metres; Blender Z up; ground plane z = 0; the creature faces -Y (forward = -Y); its left side is +X",
+ "size_m": {
+  "height": 2.199,
+  "length_y": 2.092,
+  "width_x": 1.254
+ },
+ "root_bone": "root",
+ "hip_height_m": 1.05,
+ "legs": {
+  "LL": {
+   "side": "left",
+   "position": "hind",
+   "chain": [
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toe.L"
+   ],
+   "foot_bones": [
+    "foot.L",
+    "toe.L"
+   ]
+  },
+  "LR": {
+   "side": "right",
+   "position": "hind",
+   "chain": [
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toe.R"
+   ],
+   "foot_bones": [
+    "foot.R",
+    "toe.R"
+   ]
+  }
+ },
+ "arms": {
+  "AL": {
+   "side": "left",
+   "chain": [
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "fingers.L"
+   ],
+   "hand_bones": [
+    "hand.L",
+    "fingers.L"
+   ]
+  },
+  "AR": {
+   "side": "right",
+   "chain": [
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "fingers.R"
+   ],
+   "hand_bones": [
+    "hand.R",
+    "fingers.R"
+   ]
+  }
+ },
+ "hands": {
+  "HL": {
+   "side": "left",
+   "position": "front",
+   "bones": [
+    "hand.L",
+    "fingers.L"
+   ]
+  },
+  "HR": {
+   "side": "right",
+   "position": "front",
+   "bones": [
+    "hand.R",
+    "fingers.R"
+   ]
+  }
+ },
+ "other_chains": {
+  "spine": [
+   "root",
+   "spine_1",
+   "spine_2",
+   "spine_3",
+   "spine_4"
+  ],
+  "neck_head": [
+   "neck",
+   "head"
+  ]
+ },
+ "foot_zone_m": 0.15,
+ "gait_family": "gorilla: quadrupedal knuckle-walk (hands HL/HR count as front feet when they touch the ground in >= 20 % of the cycle) or upright biped",
+ "notes": "Rest pose is a knuckle stance: both knuckles (fingers bones) and both feet on the ground; the right foot rests further forward (y = 0.17) than the left (y = 0.6). Root bone 'root' sits at the pelvis (1.16 m).",
+ "strikers": [
+  "fingers.L",
+  "fingers.R",
+  "head",
+  "toe.L",
+  "toe.R"
+ ],
+ "strikers_note": "bone TAILS the harness tracks to find the striking end-effector of the attack (the one that moves farthest)"
+}

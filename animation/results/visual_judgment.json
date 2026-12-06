@@ -1,0 +1,146 @@
+{
+ "gpt/c1_walk": {
+  "juicio": "bueno",
+  "nota": "trípode limpio y plantado, pero tímido: 0,14 m/s y pasos muy cortos"
+ },
+ "sonnet/c1_walk": {
+  "juicio": "bueno",
+  "nota": "trípode claro, pies fijos en la cuadrícula, cuerpo bajo y estable"
+ },
+ "opus/c1_walk": {
+  "juicio": "bueno",
+  "nota": "trípode limpio, algo rígido de cuerpo"
+ },
+ "fable/c1_walk": {
+  "juicio": "bueno",
+  "nota": "trípode con buena elevación de patas, natural"
+ },
+ "gpt/c1_run": {
+  "juicio": "bueno",
+  "nota": "trípode rápido y coherente, sin enredos"
+ },
+ "sonnet/c1_run": {
+  "juicio": "mediocre",
+  "nota": "patas delanteras recogidas bajo la cabeza y tirones de un cuadro (bandera)"
+ },
+ "opus/c1_run": {
+  "juicio": "bueno",
+  "nota": "trípode a 1,5 m/s, rígido pero limpio"
+ },
+ "fable/c1_run": {
+  "juicio": "mediocre",
+  "nota": "2 m/s con energía, pero las patas medias se doblan en nudo sobre el cuerpo"
+ },
+ "gpt/c1_attack": {
+  "juicio": "mediocre",
+  "nota": "golpe de pata delantera pequeño, anticipación justa (18 %)"
+ },
+ "sonnet/c1_attack": {
+  "juicio": "mediocre",
+  "nota": "pinchazo de pata delantera, con tirones en el impacto"
+ },
+ "opus/c1_attack": {
+  "juicio": "bueno",
+  "nota": "embestida de cabeza clara: se recoge, golpea y vuelve"
+ },
+ "fable/c1_attack": {
+  "juicio": "bueno",
+  "nota": "embestida de cabeza con buena anticipación"
+ },
+ "gpt/c3_walk": {
+  "juicio": "bueno",
+  "nota": "paso de 4 tiempos correcto, lento (0,28 m/s), brazos casi quietos"
+ },
+ "sonnet/c3_walk": {
+  "juicio": "mediocre",
+  "nota": "secuencia lateral correcta, pero una caña delantera se retuerce en espiral en un cuadro"
+ },
+ "opus/c3_walk": {
+  "juicio": "bueno",
+  "nota": "paso de 4 tiempos con balanceo de brazos"
+ },
+ "fable/c3_walk": {
+  "juicio": "bueno",
+  "nota": "paso más rápido (0,93 m/s) y natural, con brazos"
+ },
+ "gpt/c3_run": {
+  "juicio": "bueno",
+  "nota": "trote coherente; brazos poco expresivos"
+ },
+ "sonnet/c3_run": {
+  "juicio": "mediocre",
+  "nota": "trote correcto, pero la caña delantera se curva en gancho"
+ },
+ "opus/c3_run": {
+  "juicio": "bueno",
+  "nota": "galope transverso con buena amplitud (bandera de tirón leve)"
+ },
+ "fable/c3_run": {
+  "juicio": "roto",
+  "nota": "galope a 5 m/s con patas delanteras en S, como de goma, y cascos que se dan la vuelta"
+ },
+ "gpt/c3_attack": {
+  "juicio": "mediocre",
+  "nota": "puñetazo correcto pero pequeño para el cuerpo"
+ },
+ "sonnet/c3_attack": {
+  "juicio": "mediocre",
+  "nota": "gran alcance, pero el torso se dobla hacia atrás y el brazo atraviesa la cabeza"
+ },
+ "opus/c3_attack": {
+  "juicio": "bueno",
+  "nota": "se encabrita, sube el brazo y descarga: lo más legible del centauro"
+ },
+ "fable/c3_attack": {
+  "juicio": "mediocre",
+  "nota": "golpe amplio, pero el brazo atraviesa la cabeza en la anticipación"
+ },
+ "gpt/c5_walk": {
+  "juicio": "mediocre",
+  "nota": "marcha sobre nudillos coherente; la malla del gorila (paredes dobles) se ve gomosa en todos"
+ },
+ "sonnet/c5_walk": {
+  "juicio": "mediocre",
+  "nota": "secuencia diagonal correcta, pies que resbalan 2,5 cm/paso (bandera)"
+ },
+ "opus/c5_walk": {
+  "juicio": "mediocre",
+  "nota": "secuencia lateral, resbala 3 cm/paso (bandera), brazos gomosos"
+ },
+ "fable/c5_walk": {
+  "juicio": "mediocre",
+  "nota": "la mejor del gorila en cifras, pero brazos de goma"
+ },
+ "gpt/c5_run": {
+  "juicio": "mediocre",
+  "nota": "trote sobre nudillos, resbala 2,6 cm/paso (bandera)"
+ },
+ "sonnet/c5_run": {
+  "juicio": "mediocre",
+  "nota": "medio galope con tirones; extremidades se cruzan"
+ },
+ "opus/c5_run": {
+  "juicio": "roto",
+  "nota": "galope en el que brazos y piernas se atraviesan entre sí y se doblan como goma"
+ },
+ "fable/c5_run": {
+  "juicio": "mediocre",
+  "nota": "trote rápido, extremidades blandas"
+ },
+ "gpt/c5_attack": {
+  "juicio": "mediocre",
+  "nota": "embestida con los dos brazos al frente, legible pero rígida"
+ },
+ "sonnet/c5_attack": {
+  "juicio": "bueno",
+  "nota": "se yergue y descarga los dos puños: dramático y claro (tirón en la bandera)"
+ },
+ "opus/c5_attack": {
+  "juicio": "roto",
+  "nota": "golpe pequeño; el brazo se estira como goma y sale un hilo de malla hasta el suelo"
+ },
+ "fable/c5_attack": {
+  "juicio": "bueno",
+  "nota": "se yergue y aplasta con los dos puños; sale un poco del encuadre arriba"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 60,
+ "duracion_ciclo_s": 2.5,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 0.006130053033474063,
+  "por_pie_cm_por_paso": {
+   "FL": 0.0,
+   "FR": 0.02,
+   "HL": 0.0,
+   "HR": 0.0
+  },
+  "pasos_en_ciclo": {
+   "FL": 1,
+   "FR": 1,
+   "HL": 1,
+   "HR": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.0,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 1.529521114207455e-05
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.8361666746761705,
+  "umbral_salto_cm": 1.1995,
+  "acel_p99_mediana_cm_cuadro2": 4.225130762146214,
+  "acel_p99_max_cm_cuadro2": 32.1700243340363
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 60,
+  "familia": "quadruped",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "hand_end.R",
+  "recorrido_golpe_m": 2.199971308596192,
+  "recorrido_pct_altura": 91.70368105861574,
+  "cuadro_vel_pico": 25,
+  "cuadro_golpe": 28,
+  "cuadro_anticipacion": 15,
+  "anticipacion_m": 1.3138850816842427,
+  "anticipacion_pct_recorrido": 59.72282804554558,
+  "cuadros_anticipacion_a_pico": 10,
+  "vel_pico_ms": 16.21399294758265,
+  "picos_velocidad": 1,
+  "cuadros_recuperacion": 32,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 61
+}

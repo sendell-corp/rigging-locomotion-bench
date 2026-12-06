@@ -1,0 +1,159 @@
+{
+ "id": "criatura-1",
+ "creature": "six-legged bug (hexapod)",
+ "rig_from": "Claude Opus 5.5, task r_c1 of track R (1 R flag, the fewest for this creature)",
+ "blend": "rig.blend",
+ "armature_object": "rig",
+ "mesh_object": "body",
+ "units": "metres; Blender Z up; ground plane z = 0; the creature faces -Y (forward = -Y); its left side is +X",
+ "size_m": {
+  "height": 1.309,
+  "length_y": 1.499,
+  "width_x": 0.768
+ },
+ "root_bone": "thorax",
+ "hip_height_m": 0.8,
+ "legs": {
+  "L1": {
+   "side": "left",
+   "position": "front",
+   "chain": [
+    "coxa_front.L",
+    "femur_front.L",
+    "tibia_front.L",
+    "tarsus_front.L",
+    "foot_front.L",
+    "toe_front.L"
+   ],
+   "foot_bones": [
+    "tarsus_front.L",
+    "foot_front.L",
+    "toe_front.L"
+   ]
+  },
+  "L2": {
+   "side": "left",
+   "position": "middle",
+   "chain": [
+    "coxa_mid.L",
+    "femur_mid.L",
+    "tibia_mid.L",
+    "tarsus_mid.L",
+    "foot_mid.L",
+    "toe_mid.L"
+   ],
+   "foot_bones": [
+    "tarsus_mid.L",
+    "foot_mid.L",
+    "toe_mid.L"
+   ]
+  },
+  "L3": {
+   "side": "left",
+   "position": "back",
+   "chain": [
+    "coxa_back.L",
+    "femur_back.L",
+    "tibia_back.L",
+    "tarsus_back.L",
+    "foot_back.L",
+    "toe_back.L"
+   ],
+   "foot_bones": [
+    "tarsus_back.L",
+    "foot_back.L",
+    "toe_back.L"
+   ]
+  },
+  "R1": {
+   "side": "right",
+   "position": "front",
+   "chain": [
+    "coxa_front.R",
+    "femur_front.R",
+    "tibia_front.R",
+    "tarsus_front.R",
+    "foot_front.R",
+    "toe_front.R"
+   ],
+   "foot_bones": [
+    "tarsus_front.R",
+    "foot_front.R",
+    "toe_front.R"
+   ]
+  },
+  "R2": {
+   "side": "right",
+   "position": "middle",
+   "chain": [
+    "coxa_mid.R",
+    "femur_mid.R",
+    "tibia_mid.R",
+    "tarsus_mid.R",
+    "foot_mid.R",
+    "toe_mid.R"
+   ],
+   "foot_bones": [
+    "tarsus_mid.R",
+    "foot_mid.R",
+    "toe_mid.R"
+   ]
+  },
+  "R3": {
+   "side": "right",
+   "position": "back",
+   "chain": [
+    "coxa_back.R",
+    "femur_back.R",
+    "tibia_back.R",
+    "tarsus_back.R",
+    "foot_back.R",
+    "toe_back.R"
+   ],
+   "foot_bones": [
+    "tarsus_back.R",
+    "foot_back.R",
+    "toe_back.R"
+   ]
+  }
+ },
+ "arms": {},
+ "hands": {},
+ "other_chains": {
+  "body": [
+   "thorax",
+   "metathorax",
+   "abdomen_1",
+   "abdomen_2",
+   "abdomen_3",
+   "abdomen_4"
+  ],
+  "head": [
+   "prothorax",
+   "neck",
+   "head"
+  ],
+  "antennae": [
+   "antenna_1.L..antenna_6.L",
+   "antenna_1.R..antenna_6.R"
+  ],
+  "mandibles": [
+   "mandible_1.L",
+   "mandible_2.L",
+   "mandible_1.R",
+   "mandible_2.R"
+  ]
+ },
+ "foot_zone_m": 0.08,
+ "gait_family": "hexapod",
+ "notes": "Rest pose: all 6 tarsus tips on the ground (z about 0.03-0.06 m at the toe bones). Leg order front to back: front (prothorax), mid (thorax), back (metathorax).",
+ "strikers": [
+  "head",
+  "mandible_2.L",
+  "mandible_2.R",
+  "toe_front.L",
+  "toe_front.R",
+  "abdomen_4"
+ ],
+ "strikers_note": "bone TAILS the harness tracks to find the striking end-effector of the attack (the one that moves farthest)"
+}

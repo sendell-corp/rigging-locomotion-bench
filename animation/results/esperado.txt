@@ -1,0 +1,17 @@
+base_c1_walk|ninguna
+s01_desliz_vx1.5|deslizamiento
+s02_sin_velocidad|sin_velocidad
+s03_marcha_en_fase|coordinacion_marcha
+s04_marcha_pace|estabilidad+coordinacion_marcha
+s05_mover_reposo|rig_modificado
+base_c3_attack|ninguna
+s06_bajar4|penetracion
+s07_subir6|flotacion
+s08_romper_cierre5|cierre_ciclo
+s09_pico_torso2_6|tirones
+s10_pico_torso2_3|tirones
+s11_pico_torso2_1.5|tirones
+s12_sin_anticipacion|sin_anticipacion
+s13_no_vuelve|cierre_ciclo
+base_c5_attack|(referencia)
+s14_c5_bajar4|penetracion

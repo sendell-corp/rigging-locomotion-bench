@@ -1,0 +1,78 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 54,
+ "duracion_ciclo_s": 2.25,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 0.5324564226377728,
+  "por_pie_cm_por_paso": {
+   "LL": 0.07,
+   "LR": 0.52,
+   "HL": 1.31,
+   "HR": 0.22
+  },
+  "pasos_en_ciclo": {
+   "LL": 1,
+   "LR": 1,
+   "HL": 1,
+   "HR": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.026410608552396297,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 0.012823826788614193
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.627541665097729,
+  "umbral_salto_cm": 1.0995,
+  "acel_p99_mediana_cm_cuadro2": 2.3884921660476635,
+  "acel_p99_max_cm_cuadro2": 16.957261086409087
+ },
+ "modo_gorila": {
+  "mano_en_suelo_pct": 100.0,
+  "modo": "quadruped"
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 54,
+  "familia": "quadruped",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "fingers.R",
+  "recorrido_golpe_m": 1.961350064898295,
+  "recorrido_pct_altura": 89.19281786713485,
+  "cuadro_vel_pico": 25,
+  "cuadro_golpe": 30,
+  "cuadro_anticipacion": 20,
+  "anticipacion_m": 1.1171642804436819,
+  "anticipacion_pct_recorrido": 56.95894376211785,
+  "cuadros_anticipacion_a_pico": 5,
+  "vel_pico_ms": 9.005199166295744,
+  "picos_velocidad": 1,
+  "cuadros_recuperacion": 24,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 55
+}

@@ -1,0 +1,1135 @@
+{
+ "src": "rigs\\criatura-1_rig-opus.glb",
+ "armature_matrix_world": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "mesh_objects": [
+  "body"
+ ],
+ "mesh_parent": [
+  "rig"
+ ],
+ "mesh_min": [
+  -0.38416704535484314,
+  -0.7496941089630127,
+  2.4889038741093827e-06
+ ],
+ "mesh_max": [
+  0.38416701555252075,
+  0.7496941089630127,
+  1.3092379570007324
+ ],
+ "n_bones": 61,
+ "bones": [
+  {
+   "name": "thorax",
+   "parent": null,
+   "head": [
+    0.0,
+    0.08,
+    0.875
+   ],
+   "tail": [
+    0.0,
+    -0.1374,
+    0.8819
+   ],
+   "length": 0.2175,
+   "children": [
+    "metathorax",
+    "prothorax",
+    "coxa_mid.L",
+    "coxa_mid.R"
+   ]
+  },
+  {
+   "name": "metathorax",
+   "parent": "thorax",
+   "head": [
+    0.0,
+    0.08,
+    0.875
+   ],
+   "tail": [
+    0.0,
+    0.2879,
+    0.857
+   ],
+   "length": 0.2087,
+   "children": [
+    "abdomen_1",
+    "coxa_back.L",
+    "coxa_back.R"
+   ]
+  },
+  {
+   "name": "abdomen_1",
+   "parent": "metathorax",
+   "head": [
+    0.0,
+    0.3,
+    0.856
+   ],
+   "tail": [
+    0.0,
+    0.45,
+    0.851
+   ],
+   "length": 0.1501,
+   "children": [
+    "abdomen_2"
+   ]
+  },
+  {
+   "name": "abdomen_2",
+   "parent": "abdomen_1",
+   "head": [
+    0.0,
+    0.45,
+    0.851
+   ],
+   "tail": [
+    0.0,
+    0.58,
+    0.847
+   ],
+   "length": 0.1301,
+   "children": [
+    "abdomen_3"
+   ]
+  },
+  {
+   "name": "abdomen_3",
+   "parent": "abdomen_2",
+   "head": [
+    0.0,
+    0.58,
+    0.847
+   ],
+   "tail": [
+    0.0,
+    0.66,
+    0.836
+   ],
+   "length": 0.0808,
+   "children": [
+    "abdomen_4"
+   ]
+  },
+  {
+   "name": "abdomen_4",
+   "parent": "abdomen_3",
+   "head": [
+    0.0,
+    0.66,
+    0.836
+   ],
+   "tail": [
+    0.0,
+    0.7245,
+    0.7874
+   ],
+   "length": 0.0808,
+   "children": []
+  },
+  {
+   "name": "coxa_back.L",
+   "parent": "metathorax",
+   "head": [
+    0.13,
+    0.205,
+    0.77
+   ],
+   "tail": [
+    0.201,
+    0.262,
+    0.699
+   ],
+   "length": 0.1155,
+   "children": [
+    "femur_back.L"
+   ]
+  },
+  {
+   "name": "femur_back.L",
+   "parent": "coxa_back.L",
+   "head": [
+    0.201,
+    0.262,
+    0.699
+   ],
+   "tail": [
+    0.28,
+    0.44,
+    0.592
+   ],
+   "length": 0.2222,
+   "children": [
+    "tibia_back.L"
+   ]
+  },
+  {
+   "name": "tibia_back.L",
+   "parent": "femur_back.L",
+   "head": [
+    0.28,
+    0.44,
+    0.592
+   ],
+   "tail": [
+    0.255,
+    0.575,
+    0.341
+   ],
+   "length": 0.2861,
+   "children": [
+    "tarsus_back.L"
+   ]
+  },
+  {
+   "name": "tarsus_back.L",
+   "parent": "tibia_back.L",
+   "head": [
+    0.255,
+    0.575,
+    0.341
+   ],
+   "tail": [
+    0.301,
+    0.649,
+    0.062
+   ],
+   "length": 0.2923,
+   "children": [
+    "foot_back.L"
+   ]
+  },
+  {
+   "name": "foot_back.L",
+   "parent": "tarsus_back.L",
+   "head": [
+    0.301,
+    0.649,
+    0.062
+   ],
+   "tail": [
+    0.306,
+    0.65,
+    0.047
+   ],
+   "length": 0.0158,
+   "children": [
+    "toe_back.L"
+   ]
+  },
+  {
+   "name": "toe_back.L",
+   "parent": "foot_back.L",
+   "head": [
+    0.306,
+    0.65,
+    0.047
+   ],
+   "tail": [
+    0.311,
+    0.651,
+    0.032
+   ],
+   "length": 0.0158,
+   "children": []
+  },
+  {
+   "name": "coxa_back.R",
+   "parent": "metathorax",
+   "head": [
+    -0.13,
+    0.205,
+    0.77
+   ],
+   "tail": [
+    -0.208,
+    0.315,
+    0.696
+   ],
+   "length": 0.1538,
+   "children": [
+    "femur_back.R"
+   ]
+  },
+  {
+   "name": "femur_back.R",
+   "parent": "coxa_back.R",
+   "head": [
+    -0.208,
+    0.315,
+    0.696
+   ],
+   "tail": [
+    -0.265,
+    0.472,
+    0.605
+   ],
+   "length": 0.1902,
+   "children": [
+    "tibia_back.R"
+   ]
+  },
+  {
+   "name": "tibia_back.R",
+   "parent": "femur_back.R",
+   "head": [
+    -0.265,
+    0.472,
+    0.605
+   ],
+   "tail": [
+    -0.277,
+    0.607,
+    0.364
+   ],
+   "length": 0.2765,
+   "children": [
+    "tarsus_back.R"
+   ]
+  },
+  {
+   "name": "tarsus_back.R",
+   "parent": "tibia_back.R",
+   "head": [
+    -0.277,
+    0.607,
+    0.364
+   ],
+   "tail": [
+    -0.33,
+    0.569,
+    0.064
+   ],
+   "length": 0.307,
+   "children": [
+    "foot_back.R"
+   ]
+  },
+  {
+   "name": "foot_back.R",
+   "parent": "tarsus_back.R",
+   "head": [
+    -0.33,
+    0.569,
+    0.064
+   ],
+   "tail": [
+    -0.333,
+    0.564,
+    0.0495
+   ],
+   "length": 0.0156,
+   "children": [
+    "toe_back.R"
+   ]
+  },
+  {
+   "name": "toe_back.R",
+   "parent": "foot_back.R",
+   "head": [
+    -0.333,
+    0.564,
+    0.0495
+   ],
+   "tail": [
+    -0.336,
+    0.559,
+    0.035
+   ],
+   "length": 0.0156,
+   "children": []
+  },
+  {
+   "name": "prothorax",
+   "parent": "thorax",
+   "head": [
+    -0.0,
+    -0.14,
+    0.882
+   ],
+   "tail": [
+    -0.0,
+    -0.3444,
+    0.8634
+   ],
+   "length": 0.2053,
+   "children": [
+    "neck",
+    "coxa_front.L",
+    "coxa_front.R"
+   ]
+  },
+  {
+   "name": "neck",
+   "parent": "prothorax",
+   "head": [
+    0.0,
+    -0.36,
+    0.862
+   ],
+   "tail": [
+    0.0,
+    -0.53,
+    0.835
+   ],
+   "length": 0.1721,
+   "children": [
+    "head"
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "head": [
+    0.0,
+    -0.53,
+    0.835
+   ],
+   "tail": [
+    -0.0,
+    -0.7068,
+    0.7838
+   ],
+   "length": 0.184,
+   "children": [
+    "antenna_1.L",
+    "mandible_1.L",
+    "antenna_1.R",
+    "mandible_1.R"
+   ]
+  },
+  {
+   "name": "antenna_1.L",
+   "parent": "head",
+   "head": [
+    0.058,
+    -0.7,
+    0.875
+   ],
+   "tail": [
+    0.084,
+    -0.693,
+    0.995
+   ],
+   "length": 0.123,
+   "children": [
+    "antenna_2.L"
+   ]
+  },
+  {
+   "name": "antenna_2.L",
+   "parent": "antenna_1.L",
+   "head": [
+    0.084,
+    -0.693,
+    0.995
+   ],
+   "tail": [
+    0.099,
+    -0.672,
+    1.068
+   ],
+   "length": 0.0774,
+   "children": [
+    "antenna_3.L"
+   ]
+  },
+  {
+   "name": "antenna_3.L",
+   "parent": "antenna_2.L",
+   "head": [
+    0.099,
+    -0.672,
+    1.068
+   ],
+   "tail": [
+    0.11,
+    -0.63,
+    1.141
+   ],
+   "length": 0.0849,
+   "children": [
+    "antenna_4.L"
+   ]
+  },
+  {
+   "name": "antenna_4.L",
+   "parent": "antenna_3.L",
+   "head": [
+    0.11,
+    -0.63,
+    1.141
+   ],
+   "tail": [
+    0.121,
+    -0.567,
+    1.215
+   ],
+   "length": 0.0978,
+   "children": [
+    "antenna_5.L"
+   ]
+  },
+  {
+   "name": "antenna_5.L",
+   "parent": "antenna_4.L",
+   "head": [
+    0.121,
+    -0.567,
+    1.215
+   ],
+   "tail": [
+    0.142,
+    -0.485,
+    1.272
+   ],
+   "length": 0.102,
+   "children": [
+    "antenna_6.L"
+   ]
+  },
+  {
+   "name": "antenna_6.L",
+   "parent": "antenna_5.L",
+   "head": [
+    0.142,
+    -0.485,
+    1.272
+   ],
+   "tail": [
+    0.1697,
+    -0.3911,
+    1.3007
+   ],
+   "length": 0.102,
+   "children": []
+  },
+  {
+   "name": "mandible_1.L",
+   "parent": "head",
+   "head": [
+    0.046,
+    -0.655,
+    0.64
+   ],
+   "tail": [
+    0.042,
+    -0.676,
+    0.612
+   ],
+   "length": 0.0352,
+   "children": [
+    "mandible_2.L"
+   ]
+  },
+  {
+   "name": "mandible_2.L",
+   "parent": "mandible_1.L",
+   "head": [
+    0.042,
+    -0.676,
+    0.612
+   ],
+   "tail": [
+    0.0381,
+    -0.6976,
+    0.5845
+   ],
+   "length": 0.0352,
+   "children": []
+  },
+  {
+   "name": "antenna_1.R",
+   "parent": "head",
+   "head": [
+    -0.06,
+    -0.7,
+    0.875
+   ],
+   "tail": [
+    -0.087,
+    -0.694,
+    0.985
+   ],
+   "length": 0.1134,
+   "children": [
+    "antenna_2.R"
+   ]
+  },
+  {
+   "name": "antenna_2.R",
+   "parent": "antenna_1.R",
+   "head": [
+    -0.087,
+    -0.694,
+    0.985
+   ],
+   "tail": [
+    -0.101,
+    -0.674,
+    1.066
+   ],
+   "length": 0.0846,
+   "children": [
+    "antenna_3.R"
+   ]
+  },
+  {
+   "name": "antenna_3.R",
+   "parent": "antenna_2.R",
+   "head": [
+    -0.101,
+    -0.674,
+    1.066
+   ],
+   "tail": [
+    -0.114,
+    -0.631,
+    1.138
+   ],
+   "length": 0.0849,
+   "children": [
+    "antenna_4.R"
+   ]
+  },
+  {
+   "name": "antenna_4.R",
+   "parent": "antenna_3.R",
+   "head": [
+    -0.114,
+    -0.631,
+    1.138
+   ],
+   "tail": [
+    -0.126,
+    -0.565,
+    1.216
+   ],
+   "length": 0.1029,
+   "children": [
+    "antenna_5.R"
+   ]
+  },
+  {
+   "name": "antenna_5.R",
+   "parent": "antenna_4.R",
+   "head": [
+    -0.126,
+    -0.565,
+    1.216
+   ],
+   "tail": [
+    -0.147,
+    -0.485,
+    1.272
+   ],
+   "length": 0.0999,
+   "children": [
+    "antenna_6.R"
+   ]
+  },
+  {
+   "name": "antenna_6.R",
+   "parent": "antenna_5.R",
+   "head": [
+    -0.147,
+    -0.485,
+    1.272
+   ],
+   "tail": [
+    -0.1735,
+    -0.3927,
+    1.2996
+   ],
+   "length": 0.0999,
+   "children": []
+  },
+  {
+   "name": "mandible_1.R",
+   "parent": "head",
+   "head": [
+    -0.05,
+    -0.653,
+    0.64
+   ],
+   "tail": [
+    -0.047,
+    -0.674,
+    0.614
+   ],
+   "length": 0.0336,
+   "children": [
+    "mandible_2.R"
+   ]
+  },
+  {
+   "name": "mandible_2.R",
+   "parent": "mandible_1.R",
+   "head": [
+    -0.047,
+    -0.674,
+    0.614
+   ],
+   "tail": [
+    -0.0439,
+    -0.6944,
+    0.5875
+   ],
+   "length": 0.0336,
+   "children": []
+  },
+  {
+   "name": "coxa_front.L",
+   "parent": "prothorax",
+   "head": [
+    0.1,
+    -0.28,
+    0.77
+   ],
+   "tail": [
+    0.146,
+    -0.292,
+    0.65
+   ],
+   "length": 0.1291,
+   "children": [
+    "femur_front.L"
+   ]
+  },
+  {
+   "name": "femur_front.L",
+   "parent": "coxa_front.L",
+   "head": [
+    0.146,
+    -0.292,
+    0.65
+   ],
+   "tail": [
+    0.19,
+    -0.408,
+    0.555
+   ],
+   "length": 0.1563,
+   "children": [
+    "tibia_front.L"
+   ]
+  },
+  {
+   "name": "tibia_front.L",
+   "parent": "femur_front.L",
+   "head": [
+    0.19,
+    -0.408,
+    0.555
+   ],
+   "tail": [
+    0.206,
+    -0.411,
+    0.333
+   ],
+   "length": 0.2226,
+   "children": [
+    "tarsus_front.L"
+   ]
+  },
+  {
+   "name": "tarsus_front.L",
+   "parent": "tibia_front.L",
+   "head": [
+    0.206,
+    -0.411,
+    0.333
+   ],
+   "tail": [
+    0.219,
+    -0.505,
+    0.067
+   ],
+   "length": 0.2824,
+   "children": [
+    "foot_front.L"
+   ]
+  },
+  {
+   "name": "foot_front.L",
+   "parent": "tarsus_front.L",
+   "head": [
+    0.219,
+    -0.505,
+    0.067
+   ],
+   "tail": [
+    0.2235,
+    -0.5145,
+    0.0515
+   ],
+   "length": 0.0187,
+   "children": [
+    "toe_front.L"
+   ]
+  },
+  {
+   "name": "toe_front.L",
+   "parent": "foot_front.L",
+   "head": [
+    0.2235,
+    -0.5145,
+    0.0515
+   ],
+   "tail": [
+    0.228,
+    -0.524,
+    0.036
+   ],
+   "length": 0.0187,
+   "children": []
+  },
+  {
+   "name": "coxa_front.R",
+   "parent": "prothorax",
+   "head": [
+    -0.1,
+    -0.28,
+    0.77
+   ],
+   "tail": [
+    -0.14,
+    -0.316,
+    0.65
+   ],
+   "length": 0.1315,
+   "children": [
+    "femur_front.R"
+   ]
+  },
+  {
+   "name": "femur_front.R",
+   "parent": "coxa_front.R",
+   "head": [
+    -0.14,
+    -0.316,
+    0.65
+   ],
+   "tail": [
+    -0.19,
+    -0.457,
+    0.553
+   ],
+   "length": 0.1783,
+   "children": [
+    "tibia_front.R"
+   ]
+  },
+  {
+   "name": "tibia_front.R",
+   "parent": "femur_front.R",
+   "head": [
+    -0.19,
+    -0.457,
+    0.553
+   ],
+   "tail": [
+    -0.209,
+    -0.584,
+    0.316
+   ],
+   "length": 0.2696,
+   "children": [
+    "tarsus_front.R"
+   ]
+  },
+  {
+   "name": "tarsus_front.R",
+   "parent": "tibia_front.R",
+   "head": [
+    -0.209,
+    -0.584,
+    0.316
+   ],
+   "tail": [
+    -0.192,
+    -0.679,
+    0.066
+   ],
+   "length": 0.268,
+   "children": [
+    "foot_front.R"
+   ]
+  },
+  {
+   "name": "foot_front.R",
+   "parent": "tarsus_front.R",
+   "head": [
+    -0.192,
+    -0.679,
+    0.066
+   ],
+   "tail": [
+    -0.1905,
+    -0.6915,
+    0.051
+   ],
+   "length": 0.0196,
+   "children": [
+    "toe_front.R"
+   ]
+  },
+  {
+   "name": "toe_front.R",
+   "parent": "foot_front.R",
+   "head": [
+    -0.1905,
+    -0.6915,
+    0.051
+   ],
+   "tail": [
+    -0.189,
+    -0.704,
+    0.036
+   ],
+   "length": 0.0196,
+   "children": []
+  },
+  {
+   "name": "coxa_mid.L",
+   "parent": "thorax",
+   "head": [
+    0.125,
+    -0.06,
+    0.765
+   ],
+   "tail": [
+    0.215,
+    -0.032,
+    0.684
+   ],
+   "length": 0.1243,
+   "children": [
+    "femur_mid.L"
+   ]
+  },
+  {
+   "name": "femur_mid.L",
+   "parent": "coxa_mid.L",
+   "head": [
+    0.215,
+    -0.032,
+    0.684
+   ],
+   "tail": [
+    0.322,
+    0.003,
+    0.585
+   ],
+   "length": 0.1499,
+   "children": [
+    "tibia_mid.L"
+   ]
+  },
+  {
+   "name": "tibia_mid.L",
+   "parent": "femur_mid.L",
+   "head": [
+    0.322,
+    0.003,
+    0.585
+   ],
+   "tail": [
+    0.323,
+    -0.02,
+    0.345
+   ],
+   "length": 0.2411,
+   "children": [
+    "tarsus_mid.L"
+   ]
+  },
+  {
+   "name": "tarsus_mid.L",
+   "parent": "tibia_mid.L",
+   "head": [
+    0.323,
+    -0.02,
+    0.345
+   ],
+   "tail": [
+    0.331,
+    -0.094,
+    0.062
+   ],
+   "length": 0.2926,
+   "children": [
+    "foot_mid.L"
+   ]
+  },
+  {
+   "name": "foot_mid.L",
+   "parent": "tarsus_mid.L",
+   "head": [
+    0.331,
+    -0.094,
+    0.062
+   ],
+   "tail": [
+    0.342,
+    -0.104,
+    0.0475
+   ],
+   "length": 0.0208,
+   "children": [
+    "toe_mid.L"
+   ]
+  },
+  {
+   "name": "toe_mid.L",
+   "parent": "foot_mid.L",
+   "head": [
+    0.342,
+    -0.104,
+    0.0475
+   ],
+   "tail": [
+    0.353,
+    -0.114,
+    0.033
+   ],
+   "length": 0.0208,
+   "children": []
+  },
+  {
+   "name": "coxa_mid.R",
+   "parent": "thorax",
+   "head": [
+    -0.125,
+    -0.06,
+    0.765
+   ],
+   "tail": [
+    -0.218,
+    0.008,
+    0.674
+   ],
+   "length": 0.1468,
+   "children": [
+    "femur_mid.R"
+   ]
+  },
+  {
+   "name": "femur_mid.R",
+   "parent": "coxa_mid.R",
+   "head": [
+    -0.218,
+    0.008,
+    0.674
+   ],
+   "tail": [
+    -0.342,
+    0.045,
+    0.607
+   ],
+   "length": 0.1457,
+   "children": [
+    "tibia_mid.R"
+   ]
+  },
+  {
+   "name": "tibia_mid.R",
+   "parent": "femur_mid.R",
+   "head": [
+    -0.342,
+    0.045,
+    0.607
+   ],
+   "tail": [
+    -0.33,
+    0.045,
+    0.345
+   ],
+   "length": 0.2623,
+   "children": [
+    "tarsus_mid.R"
+   ]
+  },
+  {
+   "name": "tarsus_mid.R",
+   "parent": "tibia_mid.R",
+   "head": [
+    -0.33,
+    0.045,
+    0.345
+   ],
+   "tail": [
+    -0.328,
+    -0.017,
+    0.063
+   ],
+   "length": 0.2887,
+   "children": [
+    "foot_mid.R"
+   ]
+  },
+  {
+   "name": "foot_mid.R",
+   "parent": "tarsus_mid.R",
+   "head": [
+    -0.328,
+    -0.017,
+    0.063
+   ],
+   "tail": [
+    -0.331,
+    -0.0215,
+    0.0485
+   ],
+   "length": 0.0155,
+   "children": [
+    "toe_mid.R"
+   ]
+  },
+  {
+   "name": "toe_mid.R",
+   "parent": "foot_mid.R",
+   "head": [
+    -0.331,
+    -0.0215,
+    0.0485
+   ],
+   "tail": [
+    -0.334,
+    -0.026,
+    0.034
+   ],
+   "length": 0.0155,
+   "children": []
+  }
+ ],
+ "rotation_mode": "QUATERNION"
+}

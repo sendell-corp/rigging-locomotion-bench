@@ -1,0 +1,107 @@
+{
+ "accion": "run",
+ "cuadros_ciclo": 12,
+ "duracion_ciclo_s": 0.5,
+ "velocidad_declarada_ms": 2.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 4.625090395312616e-05,
+  "por_pie_cm_por_paso": {
+   "L1": 0.0,
+   "L2": 0.0,
+   "L3": 0.0,
+   "R1": 0.0,
+   "R2": 0.0,
+   "R3": 0.0
+  },
+  "pasos_en_ciclo": {
+   "L1": 1,
+   "L2": 1,
+   "L3": 1,
+   "R1": 1,
+   "R2": 1,
+   "R3": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.0,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 0.1999962298820416
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 9.100279697721998e-06,
+  "umbral_salto_cm": 0.6545,
+  "acel_p99_mediana_cm_cuadro2": 5.343447206617135,
+  "acel_p99_max_cm_cuadro2": 17.178532022241153
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 12,
+  "familia": "hexapod",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "marcha": {
+  "familia": "hexapod",
+  "pies": {
+   "L1": "L1",
+   "L2": "L2",
+   "L3": "L3",
+   "R1": "R1",
+   "R2": "R2",
+   "R3": "R3"
+  },
+  "factor_apoyo": {
+   "L1": 0.333,
+   "L2": 0.333,
+   "L3": 0.333,
+   "R1": 0.333,
+   "R2": 0.333,
+   "R3": 0.333
+  },
+  "apoyos_por_ciclo": {
+   "L1": 1,
+   "L2": 1,
+   "L3": 1,
+   "R1": 1,
+   "R2": 1,
+   "R3": 1
+  },
+  "fases_centro_apoyo": {
+   "L1": 0.958,
+   "L2": 0.458,
+   "L3": 0.958,
+   "R1": 0.458,
+   "R2": 0.958,
+   "R3": 0.458
+  },
+  "patron": "tripod",
+  "error_patron": 0.0,
+  "errores_todos": {
+   "tripod": 0.0,
+   "ripple": 0.111,
+   "wave": 0.228,
+   "tetrapod": 0.139
+  },
+  "factor_apoyo_medio": 0.333
+ },
+ "froude": 0.509683995922528,
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 13
+}

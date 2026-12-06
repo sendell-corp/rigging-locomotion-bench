@@ -1,0 +1,48 @@
+{
+ "version": "anim-1, fijado el 5/12/2026 ANTES de correr concursantes (validado con defectos sembrados, ver validacion/)",
+ "comun": {
+  "contacto_altura_m": 0.02,
+  "contacto_vel_vertical_ms": 0.15,
+  "desliz_max_cm_paso": 2.0,
+  "penetracion_max_cm": 1.5,
+  "cierre_max_pct_altura": 1.0,
+  "marcha_error_max": 0.1,
+  "rig_reposo_tol_m": 0.001,
+  "tiron_frac_altura": 0.01
+ },
+ "walk": {
+  "aire_max_pct": 5,
+  "tirones_max": 0,
+  "factor_apoyo_min": 0.45,
+  "estabilidad_min_pct": {
+   "hexapod": 70,
+   "quadruped": 50
+  },
+  "ciclo_min_s": 0.3,
+  "ciclo_max_s": 4.0
+ },
+ "run": {
+  "aire_max_pct": 60,
+  "tirones_max": 0,
+  "factor_apoyo_max": 0.6,
+  "estabilidad_min_pct": {},
+  "ciclo_min_s": 0.2,
+  "ciclo_max_s": 3.0
+ },
+ "attack": {
+  "aire_max_pct": 5,
+  "tirones_max": 0,
+  "estabilidad_min_pct": {
+   "hexapod": 70,
+   "quadruped": 70,
+   "biped": 70
+  },
+  "alcance_min_pct_altura": 10,
+  "anticipacion_min_pct_alcance": 8,
+  "anticipacion_min_cuadros": 2,
+  "golpes_max": 2,
+  "recuperacion_min_cuadros": 4,
+  "ciclo_min_s": 0.6,
+  "ciclo_max_s": 5.0
+ }
+}

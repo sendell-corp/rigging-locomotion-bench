@@ -1,0 +1,78 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 66,
+ "duracion_ciclo_s": 2.75,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 0.3859814796532369,
+  "por_pie_cm_por_paso": {
+   "LL": 0.0,
+   "LR": 0.0,
+   "HL": 0.77,
+   "HR": 0.77
+  },
+  "pasos_en_ciclo": {
+   "LL": 1,
+   "LR": 1,
+   "HL": 1,
+   "HR": 1
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.0,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 1.5770765720245352
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 0,
+  "cuadros_tiron": [],
+  "salto_max_cm": 0.8950107785227704,
+  "umbral_salto_cm": 1.0995,
+  "acel_p99_mediana_cm_cuadro2": 3.156143485407428,
+  "acel_p99_max_cm_cuadro2": 19.359555778160583
+ },
+ "modo_gorila": {
+  "mano_en_suelo_pct": 13.636363636363635,
+  "modo": "biped"
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 100.0,
+  "cuadros_evaluados": 13,
+  "familia": "biped",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "fingers.R",
+  "recorrido_golpe_m": 2.4091545969947994,
+  "recorrido_pct_altura": 109.55682569326055,
+  "cuadro_vel_pico": 26,
+  "cuadro_golpe": 30,
+  "cuadro_anticipacion": 19,
+  "anticipacion_m": 0.6144964009123411,
+  "anticipacion_pct_recorrido": 25.50672346552062,
+  "cuadros_anticipacion_a_pico": 7,
+  "vel_pico_ms": 13.63267084716508,
+  "picos_velocidad": 2,
+  "cuadros_recuperacion": 36,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 0,
+ "f0": 1,
+ "f1": 67
+}

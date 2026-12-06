@@ -1,0 +1,493 @@
+{
+ "src": "rigs\\criatura-5_rig-sonnet.glb",
+ "armature_matrix_world": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "mesh_objects": [
+  "body"
+ ],
+ "mesh_parent": [
+  "rig"
+ ],
+ "mesh_min": [
+  -0.6269803643226624,
+  -1.0457607507705688,
+  5.089214482723037e-06
+ ],
+ "mesh_max": [
+  0.6269802451133728,
+  1.0457611083984375,
+  2.198775291442871
+ ],
+ "n_bones": 25,
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "head": [
+    0.0,
+    0.78,
+    1.16
+   ],
+   "tail": [
+    0.0,
+    0.52,
+    1.21
+   ],
+   "length": 0.2648,
+   "children": [
+    "spine_1",
+    "thigh.L",
+    "thigh.R"
+   ]
+  },
+  {
+   "name": "spine_1",
+   "parent": "root",
+   "head": [
+    0.0,
+    0.52,
+    1.21
+   ],
+   "tail": [
+    0.0,
+    0.24,
+    1.33
+   ],
+   "length": 0.3046,
+   "children": [
+    "spine_2"
+   ]
+  },
+  {
+   "name": "spine_2",
+   "parent": "spine_1",
+   "head": [
+    0.0,
+    0.24,
+    1.33
+   ],
+   "tail": [
+    0.0,
+    -0.02,
+    1.49
+   ],
+   "length": 0.3053,
+   "children": [
+    "spine_3"
+   ]
+  },
+  {
+   "name": "spine_3",
+   "parent": "spine_2",
+   "head": [
+    0.0,
+    -0.02,
+    1.49
+   ],
+   "tail": [
+    0.0,
+    -0.22,
+    1.65
+   ],
+   "length": 0.2561,
+   "children": [
+    "spine_4"
+   ]
+  },
+  {
+   "name": "spine_4",
+   "parent": "spine_3",
+   "head": [
+    0.0,
+    -0.22,
+    1.65
+   ],
+   "tail": [
+    0.0,
+    -0.36,
+    1.77
+   ],
+   "length": 0.1844,
+   "children": [
+    "neck",
+    "clavicle.L",
+    "clavicle.R"
+   ]
+  },
+  {
+   "name": "neck",
+   "parent": "spine_4",
+   "head": [
+    0.0,
+    -0.36,
+    1.77
+   ],
+   "tail": [
+    0.0,
+    -0.5,
+    1.8
+   ],
+   "length": 0.1432,
+   "children": [
+    "head"
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "neck",
+   "head": [
+    0.0,
+    -0.5,
+    1.8
+   ],
+   "tail": [
+    0.0,
+    -0.6389,
+    1.7653
+   ],
+   "length": 0.1432,
+   "children": []
+  },
+  {
+   "name": "clavicle.L",
+   "parent": "spine_4",
+   "head": [
+    -0.0,
+    -0.36,
+    1.77
+   ],
+   "tail": [
+    0.36,
+    -0.42,
+    1.5
+   ],
+   "length": 0.454,
+   "children": [
+    "upper_arm.L"
+   ]
+  },
+  {
+   "name": "upper_arm.L",
+   "parent": "clavicle.L",
+   "head": [
+    0.36,
+    -0.42,
+    1.5
+   ],
+   "tail": [
+    0.33,
+    -0.56,
+    0.86
+   ],
+   "length": 0.6558,
+   "children": [
+    "forearm.L"
+   ]
+  },
+  {
+   "name": "forearm.L",
+   "parent": "upper_arm.L",
+   "head": [
+    0.33,
+    -0.56,
+    0.86
+   ],
+   "tail": [
+    0.26,
+    -0.74,
+    0.3
+   ],
+   "length": 0.5924,
+   "children": [
+    "hand.L"
+   ]
+  },
+  {
+   "name": "hand.L",
+   "parent": "forearm.L",
+   "head": [
+    0.26,
+    -0.74,
+    0.3
+   ],
+   "tail": [
+    0.25,
+    -0.86,
+    0.07
+   ],
+   "length": 0.2596,
+   "children": [
+    "fingers.L"
+   ]
+  },
+  {
+   "name": "fingers.L",
+   "parent": "hand.L",
+   "head": [
+    0.25,
+    -0.86,
+    0.07
+   ],
+   "tail": [
+    0.25,
+    -1.1096,
+    -0.0013
+   ],
+   "length": 0.2596,
+   "children": []
+  },
+  {
+   "name": "clavicle.R",
+   "parent": "spine_4",
+   "head": [
+    0.0,
+    -0.36,
+    1.77
+   ],
+   "tail": [
+    -0.36,
+    -0.42,
+    1.5
+   ],
+   "length": 0.454,
+   "children": [
+    "upper_arm.R"
+   ]
+  },
+  {
+   "name": "upper_arm.R",
+   "parent": "clavicle.R",
+   "head": [
+    -0.36,
+    -0.42,
+    1.5
+   ],
+   "tail": [
+    -0.33,
+    -0.56,
+    0.86
+   ],
+   "length": 0.6558,
+   "children": [
+    "forearm.R"
+   ]
+  },
+  {
+   "name": "forearm.R",
+   "parent": "upper_arm.R",
+   "head": [
+    -0.33,
+    -0.56,
+    0.86
+   ],
+   "tail": [
+    -0.26,
+    -0.74,
+    0.3
+   ],
+   "length": 0.5924,
+   "children": [
+    "hand.R"
+   ]
+  },
+  {
+   "name": "hand.R",
+   "parent": "forearm.R",
+   "head": [
+    -0.26,
+    -0.74,
+    0.3
+   ],
+   "tail": [
+    -0.25,
+    -0.86,
+    0.07
+   ],
+   "length": 0.2596,
+   "children": [
+    "fingers.R"
+   ]
+  },
+  {
+   "name": "fingers.R",
+   "parent": "hand.R",
+   "head": [
+    -0.25,
+    -0.86,
+    0.07
+   ],
+   "tail": [
+    -0.25,
+    -1.1096,
+    -0.0013
+   ],
+   "length": 0.2596,
+   "children": []
+  },
+  {
+   "name": "thigh.L",
+   "parent": "root",
+   "head": [
+    0.28,
+    0.52,
+    1.04
+   ],
+   "tail": [
+    0.313,
+    0.655,
+    0.62
+   ],
+   "length": 0.4424,
+   "children": [
+    "shin.L"
+   ]
+  },
+  {
+   "name": "shin.L",
+   "parent": "thigh.L",
+   "head": [
+    0.313,
+    0.655,
+    0.62
+   ],
+   "tail": [
+    0.34,
+    0.82,
+    0.28
+   ],
+   "length": 0.3789,
+   "children": [
+    "foot.L"
+   ]
+  },
+  {
+   "name": "foot.L",
+   "parent": "shin.L",
+   "head": [
+    0.34,
+    0.82,
+    0.28
+   ],
+   "tail": [
+    0.38,
+    0.6,
+    0.09
+   ],
+   "length": 0.2934,
+   "children": [
+    "toe.L"
+   ]
+  },
+  {
+   "name": "toe.L",
+   "parent": "foot.L",
+   "head": [
+    0.38,
+    0.6,
+    0.09
+   ],
+   "tail": [
+    0.4004,
+    0.3138,
+    0.0287
+   ],
+   "length": 0.2934,
+   "children": []
+  },
+  {
+   "name": "thigh.R",
+   "parent": "root",
+   "head": [
+    -0.28,
+    0.46,
+    1.04
+   ],
+   "tail": [
+    -0.335,
+    0.419,
+    0.6
+   ],
+   "length": 0.4453,
+   "children": [
+    "shin.R"
+   ]
+  },
+  {
+   "name": "shin.R",
+   "parent": "thigh.R",
+   "head": [
+    -0.335,
+    0.419,
+    0.6
+   ],
+   "tail": [
+    -0.38,
+    0.44,
+    0.24
+   ],
+   "length": 0.3634,
+   "children": [
+    "foot.R"
+   ]
+  },
+  {
+   "name": "foot.R",
+   "parent": "shin.R",
+   "head": [
+    -0.38,
+    0.44,
+    0.24
+   ],
+   "tail": [
+    -0.4,
+    0.17,
+    0.09
+   ],
+   "length": 0.3095,
+   "children": [
+    "toe.R"
+   ]
+  },
+  {
+   "name": "toe.R",
+   "parent": "foot.R",
+   "head": [
+    -0.4,
+    0.17,
+    0.09
+   ],
+   "tail": [
+    -0.4,
+    -0.1326,
+    0.0252
+   ],
+   "length": 0.3095,
+   "children": []
+  }
+ ],
+ "rotation_mode": "QUATERNION"
+}

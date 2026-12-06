@@ -1,0 +1,82 @@
+{
+ "accion": "attack",
+ "cuadros_ciclo": 66,
+ "duracion_ciclo_s": 2.75,
+ "velocidad_declarada_ms": 0.0,
+ "banderas": [
+  "tirones"
+ ],
+ "avisos": [],
+ "deslizamiento": {
+  "cm_por_paso": 1.737378448803289,
+  "por_pie_cm_por_paso": {
+   "LL": 0.0,
+   "LR": 0.82,
+   "HL": 2.42,
+   "HR": 2.38
+  },
+  "pasos_en_ciclo": {
+   "LL": 1,
+   "LR": 1,
+   "HL": 2,
+   "HR": 2
+  },
+  "nota": "suma del desplazamiento horizontal de los v\u00e9rtices del pie que siguen en el suelo entre cuadros, por apoyo"
+ },
+ "penetracion": {
+  "max_cm": 0.017089457833208144,
+  "cuadros_pct": 0.0
+ },
+ "flotacion": {
+  "pct_cuadros_sin_apoyo": 0.0,
+  "altura_media_punto_mas_bajo_cm": 1.0035676255938597
+ },
+ "cierre": {
+  "error_max_cm": 0.0,
+  "error_pct_altura": 0.0
+ },
+ "suavidad": {
+  "tirones": 1,
+  "cuadros_tiron": [
+   39
+  ],
+  "salto_max_cm": 5.506489728511834,
+  "umbral_salto_cm": 1.0995,
+  "acel_p99_mediana_cm_cuadro2": 4.032690304682669,
+  "acel_p99_max_cm_cuadro2": 63.89984050797373
+ },
+ "modo_gorila": {
+  "mano_en_suelo_pct": 42.42424242424242,
+  "modo": "quadruped"
+ },
+ "estabilidad": {
+  "cm_dentro_pct": 95.0,
+  "cuadros_evaluados": 40,
+  "familia": "quadruped",
+  "nota": "CM = centroide de los v\u00e9rtices deformados; apoyo = casco convexo de los v\u00e9rtices a < 2 cm del suelo"
+ },
+ "ataque": {
+  "efector": "fingers.L",
+  "recorrido_golpe_m": 2.6863051353638654,
+  "recorrido_pct_altura": 122.16030629212668,
+  "cuadro_vel_pico": 36,
+  "cuadro_golpe": 44,
+  "cuadro_anticipacion": 32,
+  "anticipacion_m": 2.611643643728842,
+  "anticipacion_pct_recorrido": 97.22066228991852,
+  "cuadros_anticipacion_a_pico": 4,
+  "vel_pico_ms": 23.37680166368099,
+  "picos_velocidad": 1,
+  "cuadros_recuperacion": 22,
+  "vuelve_inicio_cm": 0.0,
+  "nota": "golpe = tramo de m\u00e1xima velocidad del efector; anticipaci\u00f3n = retroceso contra la direcci\u00f3n del golpe antes del pico"
+ },
+ "rig": {
+  "max_desplazamiento_m": 0.0001,
+  "huesos_nuevos": [],
+  "huesos_borrados": []
+ },
+ "n_banderas": 1,
+ "f0": 1,
+ "f1": 67
+}
